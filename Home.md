@@ -32,7 +32,7 @@
 ##### Team members:
 Samuel Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Velásquez.
 ##### Product Vision Board.
-![](C:\Users\Valentina\Desktop\PantryPal\proyecto_integrador.wiki\img)
+[[img/Product Vision Board.png]]
 ##### Domain Model.
 ##### Information Gathering.
 ##### Project References.
