@@ -29,7 +29,8 @@
 ##### Retrospective 4.
 
 ## Activities 
-##### Team members.
+##### Team members:
+Samuel Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Velásquez.
 ##### Product Vision.
 ##### Product Vision Board.
 ##### Domain Model.
