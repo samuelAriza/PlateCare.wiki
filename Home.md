@@ -30,7 +30,7 @@
 
 ## Activities 
 ##### Team members:
-Samuel Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Velásquez.
+Samuel Andres Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Velásquez.
 ##### Product Vision Board:
 [[img/Product Vision Board.png]]
 ##### Domain Model.
