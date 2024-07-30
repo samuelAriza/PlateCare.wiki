@@ -1,8 +1,8 @@
 ## Deliverables 
-### 1. Deliverable 1.
-### 2. Deliverable 2.
-### 3. Deliberable 3.
-### 4. Deliverable 4.
+### Deliverable 1.
+### Deliverable 2.
+### Deliberable 3.
+### Deliverable 4.
 
 ## Weekly meetings
 Weekly 1: 18-07-2024.
