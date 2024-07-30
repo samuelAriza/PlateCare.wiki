@@ -1,18 +1,18 @@
 ## Deliverables 
 ##### Deliverable 1.
-### Deliverable 2.
-### Deliberable 3.
-### Deliverable 4.
+##### Deliverable 2.
+##### Deliberable 3.
+##### Deliverable 4.
 
 ## Weekly meetings
-Weekly 1: 18-07-2024.
-Weekly 2: 25-07-2024.
-Weekly 3: 01-08-2024.
-Weekly 4: 08-08-2024.
-Weekly 5: 15-08-2024.
-Weekly 6: 22-08-2024.
-Weekly 7: 29-08-2024.
-Weekly 8: 05-09-2024.
+##### Weekly 1: 18-07-2024.
+##### Weekly 2: 25-07-2024.
+##### Weekly 3: 01-08-2024.
+##### Weekly 4: 08-08-2024.
+##### Weekly 5: 15-08-2024.
+##### Weekly 6: 22-08-2024.
+##### Weekly 7: 29-08-2024.
+##### Weekly 8: 05-09-2024.
 Weekly 9: 12-09-2024.
 Weekly 10: 19-09-2024.
 Weekly 11: 26-09-2024.
