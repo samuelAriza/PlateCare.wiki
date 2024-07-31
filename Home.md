@@ -32,7 +32,7 @@
 ##### Team members:
 Samuel Andres Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Velásquez.
 ##### Product Vision Board:
-[[img/Product Vision Board.png]]
+[[img/Product Vision Board 1.png]]
 ##### Domain Model.
 1. Vocabulario:
 2. Reglas básicas:
