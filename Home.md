@@ -34,6 +34,7 @@ Samuel Andres Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Vel
 ##### Product Vision Board:
 [[img/Product Vision Board.png]]
 ##### Domain Model.
+[[img/Domain Model.jpeg]]
 ##### Information Gathering.
 ##### Project References.
 ##### Functional Requirements.
