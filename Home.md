@@ -34,9 +34,9 @@ Samuel Andres Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Vel
 ##### Product Vision Board:
 [[img/Product Vision Board.png]]
 ##### Domain Model.
-Vocabulario:
-Reglas básicas:
-Diagrama de relaciones:  
+1. Vocabulario:
+2. Reglas básicas:
+3. Diagrama de relaciones:  
 [[img/Domain Model.jpeg]]
 ##### Information Gathering.
 ##### Project References.
