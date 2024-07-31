@@ -33,10 +33,8 @@
 * Samuel Andres Ariza Gomez. 
 * Valentina Benitez Zapata.
 * Darieth Farid Sánchez Velásquez.
-
 ##### Product Vision Board:
 [[img/Product Vision Board 1.png]]
-
 ##### Domain Model.
 1. Vocabulary:
 * Waste.
@@ -47,7 +45,6 @@
 * Excess feed.
 * Expiration date.
 * Daily production.
-
 2. Business rules:
 * Los clientes pueden o no hacer varios comentarios a muchas empresas, y las empresas pueden o no recibir comentarios de muchos clientes.
 * Los clientes pueden o no puntear a muchas empresas y las empresa pueden recibir puntuaciones de ningún o muchos clientes.
@@ -57,10 +54,8 @@
 * Las compras contienen 1 o varios tipo de comida y la comida puede estar en una o más compras (esta relación es de composición debido a que si no sobra comida, no hay nada para vender).
 * Las empresas pueden hacer ninguna (en el caso que no sobre comida) o muchas donaciones, y las donaciones están asociadas a una empresa.
 * Las fundaciones pueden recibir una o varias donaciones, pero cada donación está asociada a una fundación.
-
 3. Relationships:  
 [[img/Domain Model.jpeg]]
-
 ##### Information Gathering.
 ##### Project References.
 ##### Functional Requirements.
