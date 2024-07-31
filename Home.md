@@ -30,7 +30,7 @@
 
 ## Activities 
 ##### Team members:
-* Samuel Andres Ariza Gomez. 
+* Samuel Andrés Ariza Gómez. 
 * Valentina Benitez Zapata.
 * Darieth Farid Sánchez Velásquez.
 ##### Product Vision Board:
