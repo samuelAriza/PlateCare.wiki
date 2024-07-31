@@ -34,9 +34,17 @@ Samuel Andres Ariza Gomez, Valentina Benitez Zapata Y Darieth Farid Sánchez Vel
 ##### Product Vision Board:
 [[img/Product Vision Board 1.png]]
 ##### Domain Model.
-1. Vocabulario:
-2. Reglas básicas:
-3. Diagrama de relaciones:  
+1. Vocabulary:
+2. Business rules:
+* Los clientes pueden o no hacer varios comentarios a muchas empresas, y las empresas pueden o no recibir comentarios de muchos clientes.
+* Los clientes pueden o no puntear a muchas empresas y las empresa pueden recibir puntuaciones de ningún o muchos clientes.
+* Las empresas producen 1 o muchos tipo de comida, y un tipo de comida puede ser producida por una o muchas empresas (esta relación es de composición debido a que si no se produce comida no hay empresa y viceversa).
+* La empresa puede vender nigúna (en el caso de que no haya sobrado alimento) o mcuhas compras, una compra está asociada solo a 1 empresa.
+* Los clientes pueden comprar 1 o muchas compras y cada compra está asociada solo a 1 cliente.
+* Las compras contienen 1 o varios tipo de comida y la comida puede estar en una o más compras (esta relación es de composición debido a que si no sobra comida, no hay nada para vender).
+* Las empresas pueden hacer ninguna (en el caso que no sobre comida) o muchas donaciones, y las donaciones están asociadas a una empresa.
+* Las fundaciones pueden recibir una o varias donaciones, pero cada donación está asociada a una fundación.
+3. Relationships:  
 [[img/Domain Model.jpeg]]
 ##### Information Gathering.
 ##### Project References.
