@@ -1,14 +1,7 @@
-## Deliverables 
 ##### Deliverable 1.
 ##### Deliverable 2.
 ##### Deliberable 3.
 ##### Deliverable 4.
-
-## Retrospective
-##### Retrospective 1.
-##### Retrospective 2.
-##### Retrospective 3.
-##### Retrospective 4.
 
 ## Activities 
 ##### Team members:
