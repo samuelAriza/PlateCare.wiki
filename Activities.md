@@ -1,3 +1,4 @@
+Activities
 ##### Team members:
 * Samuel Andrés Ariza Gómez. 
 * Valentina Benitez Zapata.
