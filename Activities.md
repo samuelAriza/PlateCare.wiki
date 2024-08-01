@@ -22,7 +22,7 @@
 * Companies may make no donations (if there is no leftover food) or many donations, and donations are associated with one company.
 * Foundations can receive one or several donations, but each donation is associated with a single foundation.
 3. Relationships:  
-[[img/Domain Model.jpeg]]
+[[img/Domain Model 2.jpeg]]
 ##### Information Gathering.
 ##### Project References.
 ##### Functional Requirements.
