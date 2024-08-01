@@ -46,14 +46,12 @@
 * Expiration date.
 * Daily production.
 2. Business rules:
-* Los clientes pueden o no hacer varios comentarios a muchas empresas, y las empresas pueden o no recibir comentarios de muchos clientes.
-* Los clientes pueden o no puntear a muchas empresas y las empresa pueden recibir puntuaciones de ningún o muchos clientes.
-* Las empresas producen 1 o muchos tipo de comida, y un tipo de comida puede ser producida por una o muchas empresas (esta relación es de composición debido a que si no se produce comida no hay empresa y viceversa).
-* La empresa puede vender nigúna (en el caso de que no haya sobrado alimento) o mcuhas compras, una compra está asociada solo a 1 empresa.
-* Los clientes pueden comprar 1 o muchas compras y cada compra está asociada solo a 1 cliente.
-* Las compras contienen 1 o varios tipo de comida y la comida puede estar en una o más compras (esta relación es de composición debido a que si no sobra comida, no hay nada para vender).
-* Las empresas pueden hacer ninguna (en el caso que no sobre comida) o muchas donaciones, y las donaciones están asociadas a una empresa.
-* Las fundaciones pueden recibir una o varias donaciones, pero cada donación está asociada a una fundación.
+* A company can produce one or many meals, and a meal can be produced by one or many companies.
+* The company may sell no purchases (in case there is no leftover food) or many purchases; a purchase is associated with only one company.
+* Customers can make one or many purchases, and each purchase is associated with a single customer.
+* Purchases contain one or several types of food, and food can be part of one or more purchases (the relationship is one of composition because if there is no leftover food, there is nothing to sell).
+* Companies may make no donations (if there is no leftover food) or many donations, and donations are associated with one company.
+* Foundations can receive one or several donations, but each donation is associated with a single foundation.
 3. Relationships:  
 [[img/Domain Model.jpeg]]
 ##### Information Gathering.
