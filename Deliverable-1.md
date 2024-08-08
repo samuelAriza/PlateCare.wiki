@@ -1,6 +1,21 @@
 ### 1. Introduction
 ### 1.1. Purpose
+Reduce food waste by connecting consumers with chain restaurants that offer surplus food at low prices. If these foods are not sold, they will be donated to foundations to support those most in need.
 ### 1.2. Scope
+**Access module:**  
+Allows new users to create an account and verifies the credentials entered by the user (email and password) to grant account access.
+
+**Inventory module:**  
+Enables adding, editing, or deleting products from the inventory, including details such as name, category, total quantity, and sale price.
+
+**Sales module:**  
+Allows products to be listed by specifying the name, category, surplus quantity, listing price, availability time, and type (donation or sale).
+
+**Analysis module:**  
+Collects and analyzes data from the Inventory and Sales modules to present charts that help restaurant chains prevent food waste.
+
+**Persistence module:**  
+Manages data storage, including the creation, updating, and deletion of records.
 ### 1.3. Product Overview
 ### 1.3.1. Product perspective
 ### 1.3.2. Product functions
