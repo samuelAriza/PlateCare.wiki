@@ -50,6 +50,12 @@ Given that the primary purpose of the project is academic, besides configuring d
 * Collect and analyze data from the Inventory and Sales modules.
 * Manage data storage, including creating, updating, and deleting records.
 ### 1.3.3. User characteristics
+The three types of users, including restaurant chain administrators, foundation administrators, and consumers (both young and adults from the city aged 16 to 50), have:
+
+* **Educational Level:** Secondary or higher education.
+* **Experience:** Most have a high familiarity with using web applications.
+* **Technical Knowledge:** The level of technical knowledge varies, although most users are familiar with how marketplace platforms work.
+* **Disabilities:** The only disability that could impede the use of the web application is visual impairment. Currently, we do not have the necessary tools to adequately adapt the functionality to this condition.
 ### 1.3.4. Limitations:
 **Regulatory policies:**
 * must comply with local regulations related to food donation, food safety, and e-commerce.
