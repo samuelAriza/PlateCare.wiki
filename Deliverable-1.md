@@ -21,29 +21,29 @@ Manages data storage, including the creation, updating, and deletion of records.
 ### 1.3.2. Product functions
 ### 1.3.3. User characteristics
 ### 1.3.4. Limitations:
-Regulatory policies:
+**Regulatory policies:**
 * must comply with local regulations related to food donation, food safety, and e-commerce.
 
-Hardware limitations:
+**Hardware limitations:**
 * The application must be optimized to function efficiently on servers with minimal specifications to ensure good performance and acceptable response times even in environments with limited resources.
 
-Audit functions: 
+**Audit functions:** 
 * The application must include an audit system that records all sales and donation transactions, ensuring that data can be reviewed to comply with transparency and social responsibility policies.
 
-Control functions: 
+**Control functions:** 
 * PantryPal must implement strict access controls, allowing only authorized chain restaurant administrators to modify prices, quantities, and donation options.
 
-Criticality of the application:
+**Criticality of the application:**
 * PantryPal is essential for reducing food waste in chain restaurants; any service interruption could result in lost opportunities to sell or donate food.
 
-Physical/mental considerations: 
+**Physical/mental considerations:** 
 * The PantryPal interface must be accessible, with an intuitive design that facilitates use by employees with varying levels of technological skill
 
 ### 1.4. Definitions:
-Total Quantity: It is the initial quantity of products entered into the inventory.
-Excess Quantity: Products that were not sold and will be published through our web application.
-Selling Price: It is the regular price at which the restaurant chain sells its products.
-Publication Price: It is the price at which the restaurant chain will sell its products through our website.
+**Total Quantity:** It is the initial quantity of products entered into the inventory.
+**Excess Quantity:** Products that were not sold and will be published through our web application.
+**Selling Price:** It is the regular price at which the restaurant chain sells its products.
+**Publication Price:** It is the price at which the restaurant chain will sell its products through our website.
 ### 2. References
 ### 3. Specific requirements
 ### 3.1. External interfaces
@@ -51,43 +51,43 @@ Publication Price: It is the price at which the restaurant chain will sell its p
 ### 3.3. Usability requirements
 ### 3.4. Performance requirements
 ### 3.5. Logical database requirements
-Types of Information Used by Various Functions: 
-* Food Information: Name, type, expiration date, quantity, and price.
-* Chain Restaurant Information: Address, name, NIT, description, amount of food produced, and amount of food published in the sale module.
-* Customer Information: Names.
-* Foundation Information: Names.
-* Purchase Information: Date, name of the food, price, company from which the food came, and payment details.
-* Donation Information: Date, company from which the donation came, and the name of the foundation receiving the donation.
+**Types of Information Used by Various Functions:** 
+* **Food Information:** Name, type, expiration date, quantity, and price.
+* **Chain Restaurant Information:** Address, name, NIT, description, amount of food produced, and amount of food published in the sale module.
+* **Customer Information:** Names.
+* **Foundation Information:** Names.
+* **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
+* **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.
 
-Frequency of Use:
-* Chain Restaurant Details: Provided once. Food production and sales are updated daily.
-* Customer and Foundation Information: Provided once.
-* Purchase Information: Used once at the moment of purchase confirmation.
-* Donation Information: Used once at the moment of donation confirmation.
+**Frequency of Use:**
+* **Chain Restaurant Details:** Provided once. Food production and sales are updated daily.
+* **Customer and Foundation Information:** Provided once.
+* **Purchase Information:** Used once at the moment of purchase confirmation.
+* **Donation Information:** Used once at the moment of donation confirmation.
 
-Accessing Capabilities:
-* Chain Restaurant Administrators: Can access and update food information.
-* Customers: Can view and purchase food.
-* Foundations: Can view available products for donation and request quantities.
+**Accessing Capabilities:**
+* **Chain Restaurant Administrators:** Can access and update food information.
+* **Customers:** Can view and purchase food.
+* **Foundations:** Can view available products for donation and request quantities.
 
-Data Entities and Their Relationships:
-* Chain Restaurants: Related to food types they produce and customer purchases.
-* Customers: Related to food types they buy and chain restaurants through their purchases.
-* Foundations: Related to chain restaurants through donations received.
+**Data Entities and Their Relationships:**
+* **Chain Restaurants:** Related to food types they produce and customer purchases.
+* **Customers:** Related to food types they buy and chain restaurants through their purchases.
+* **Foundations:** Related to chain restaurants through donations received.
 
-Integrity Constraints:
-* Food Items: Must include quantity, price, name, type, category, and expiration date. Cannot be published or added without this information.
-* Chain Restaurants: Must provide NIT, name, email, and address for registration.
-* Foundations: Must provide name and address for registration.
+**Integrity Constraints:**
+* **Food Items:** Must include quantity, price, name, type, category, and expiration date. Cannot be published or added without this information.
+* **Chain Restaurants:** Must provide NIT, name, email, and address for registration.
+* **Foundations:** Must provide name and address for registration.
 
 ### 3.6. Design constraints:
-must be developed using the technologies and tools provided by Django. This implies that:
+**must be developed using the technologies and tools provided by Django. This implies that:**
 * The application must follow Django's Model-Template-View (MTV) pattern. Database interactions must be conducted through Django's ORM, HTML generation must use Django's template system.
 
-Lack of information to feed the database. This implies that:
+**Lack of information to feed the database. This implies that:**
 * We need to generate some data using AI to perform tests on the web application. Improving this process will enhance the testing.
 
-Lack of time and experience. This implies that:
+**Lack of time and experience. This implies that:**
 * There is a need to quickly adapt to new job methodologies to develop a functional web application within a short timeframe. This constraint may affect the quality of the design and implementation of the application.
 
 ### 4. Video
