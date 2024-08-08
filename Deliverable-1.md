@@ -14,7 +14,7 @@
 ### 3.3. Usability requirements
 ### 3.4. Performance requirements
 ### 3.5. Logical database requirements
-#### * Types of information used by various functions
+* Types of information used by various functions
 ### 3.6. Design constraints
 ### 4. Video
 ### 5. Project management
