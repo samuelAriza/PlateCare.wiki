@@ -18,7 +18,7 @@ Collects and analyzes data from the Inventory and Sales modules to present chart
 Manages data storage, including the creation, updating, and deletion of records.
 ### 1.3. Product Overview
 ### 1.3.1. Product perspective
-**a) System Interfaces:**
+**System Interfaces:**
 PantryPal consists of five modules: Access, Inventory, Sales, Analysis, and Persistence. Inventory, Sales, and Analysis each correspond to a Django application, while Access and Persistence operate across all three.
 
 **b) User Interfaces:**
