@@ -21,7 +21,7 @@ Manages data storage, including the creation, updating, and deletion of records.
 **System Interfaces:**
 PantryPal consists of five modules: Access, Inventory, Sales, Analysis, and Persistence. Inventory, Sales, and Analysis each correspond to a Django application, while Access and Persistence operate across all three.
 
-**b) User Interfaces:**
+**User Interfaces:**
 **Restaurant Chains:** Can access the Access, Inventory, Sales, and Analysis modules via a web interface. In the Access module, they need to register and log in; in the Inventory module, they can add, edit, or delete products; in the Sales module, they can list products; and in the Analysis module, they can view charts.
 **Foundations:** Can access the Access and Sales modules via a web interface. In the Access module, they need to register and log in, and in the Sales module, they can view products and add those products to the cart at no cost.
 **Consumers:** Access the Sales module via a web interface, where they can view products and add them to the cart.
