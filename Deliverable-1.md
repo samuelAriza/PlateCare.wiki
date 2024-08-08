@@ -16,7 +16,7 @@
 ### 3.5. Logical database requirements
 * Types of Information Used by Various Functions:
 
-* * Food Information: Name, type, expiration date, quantity, and price.
+> * Food Information: Name, type, expiration date, quantity, and price.
 * Chain Restaurant Information: Address, name, NIT, description, amount of food produced, and amount of food published in the sale module.
 * Customer Information: Names.
 * Foundation Information: Names.
