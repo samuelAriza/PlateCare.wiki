@@ -43,6 +43,15 @@ Integrity Constraints:
 * Chain Restaurants: Must provide NIT, name, email, and address for registration.
 * Foundations: Must provide name and address for registration.
 
-### 3.6. Design constraints
+### 3.6. Design constraints:
+must be developed using the technologies and tools provided by Django. This implies that:
+* The application must follow Django's Model-Template-View (MTV) pattern. Database interactions must be conducted through Django's ORM, HTML generation must use Django's template system.
+
+Lack of information to feed the database. This implies that:
+* We need to generate some data using AI to perform tests on the web application. Improving this process will enhance the testing.
+
+Lack of time and experience. This implies that:
+* There is a need to quickly adapt to new job methodologies to develop a functional web application within a short timeframe. This constraint may affect the quality of the design and implementation of the application.
+
 ### 4. Video
 ### 5. Project management
