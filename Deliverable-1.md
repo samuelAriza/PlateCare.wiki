@@ -18,30 +18,23 @@ Collects and analyzes data from the Inventory and Sales modules to present chart
 Manages data storage, including the creation, updating, and deletion of records.
 ### 1.3. Product Overview
 ### 1.3.1. Product perspective
-**System Interfaces:**
-PantryPal consists of five modules: Access, Inventory, Sales, Analysis, and Persistence. Inventory, Sales, and Analysis each correspond to a Django application, while Access and Persistence operate across all three.
+**a) System Interfaces:** PantryPal consists of five modules: Access, Inventory, Sales, Analysis, and Persistence. Inventory, Sales, and Analysis each correspond to a Django application, while Access and Persistence operate across all three.
 
-**User Interfaces:**
-**Restaurant Chains:** Can access the Access, Inventory, Sales, and Analysis modules via a web interface. In the Access module, they need to register and log in; in the Inventory module, they can add, edit, or delete products; in the Sales module, they can list products; and in the Analysis module, they can view charts.
-**Foundations:** Can access the Access and Sales modules via a web interface. In the Access module, they need to register and log in, and in the Sales module, they can view products and add those products to the cart at no cost.
-**Consumers:** Access the Sales module via a web interface, where they can view products and add them to the cart.
-**c) Hardware Interfaces:**
-No specific hardware interfaces are required, as the application runs on a web server and is accessed through web browsers.
+**b) User Interfaces:**
+* **Restaurant Chains:** Can access the Access, Inventory, Sales, and Analysis modules via a web interface. In the Access module, they need to register and log in; in the Inventory module, they can add, edit, or delete products; in the Sales module, they can list products; and in the Analysis module, they can view charts.
+* **Foundations:** Can access the Access and Sales modules via a web interface. In the Access module, they need to register and log in, and in the Sales module, they can view products and add those products to the cart at no cost.
+* **Consumers:** Access the Sales module via a web interface, where they can view products and add them to the cart.
+**c) Hardware Interfaces:** No specific hardware interfaces are required, as the application runs on a web server and is accessed through web browsers.
 
-**d) Software Interfaces:**
-Internal Django APIs, Django ORM for interacting with the database (SQLite), and the OpenAI API for simulating data.
+**d) Software Interfaces:** Internal Django APIs, Django ORM for interacting with the database (SQLite), and the OpenAI API for simulating data.
 
-**e) Communication Interfaces:**
-Uses the HTTPS protocol to ensure secure communication between the web server (where Django is deployed) and user browsers.
+**e) Communication Interfaces:** Uses the HTTPS protocol to ensure secure communication between the web server (where Django is deployed) and user browsers.
 
-**f) Memory:**
-The Sales module requires approximately 2 GB of RAM on the server to handle up to 1,000 simultaneous orders, depending on the configuration of the Django server.
+**f) Memory:** The Sales module requires approximately 2 GB of RAM on the server to handle up to 1,000 simultaneous orders, depending on the configuration of the Django server.
 
-**g) Operations:**
-In the Access module, users register and log in; in the Inventory module, they add, edit, or delete products; in the Sales module, they list products; in the Analysis module, they view charts; and in the Persistence module, they manage data storage.
+**g) Operations:** In the Access module, users register and log in; in the Inventory module, they add, edit, or delete products; in the Sales module, they list products; in the Analysis module, they view charts; and in the Persistence module, they manage data storage.
 
-**h) Site Adaptation Requirements:**
-Given that the primary purpose of the project is academic, besides configuring dependencies using a virtual environment, no additional specific configurations are required for deploying the web application.
+**h) Site Adaptation Requirements:** Given that the primary purpose of the project is academic, besides configuring dependencies using a virtual environment, no additional specific configurations are required for deploying the web application.
 ### 1.3.2. Product functions
 ### 1.3.3. User characteristics
 ### 1.3.4. Limitations:
