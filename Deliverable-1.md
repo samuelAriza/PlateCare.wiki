@@ -6,7 +6,11 @@
 ### 1.3.2. Product functions
 ### 1.3.3. User characteristics
 ### 1.3.4. Limitations
-### 1.4. Definitions
+### 1.4. Definitions:
+Total Quantity: It is the initial quantity of products entered into the inventory.
+Excess Quantity: Products that were not sold and will be published through our web application.
+Selling Price: It is the regular price at which the restaurant chain sells its products.
+Publication Price: It is the price at which the restaurant chain will sell its products through our website.
 ### 2. References
 ### 3. Specific requirements
 ### 3.1. External interfaces
