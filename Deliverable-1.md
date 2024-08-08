@@ -76,22 +76,22 @@ The three types of users, including restaurant chain administrators, foundation 
 * The PantryPal interface must be accessible, with an intuitive design that facilitates use by employees with varying levels of technological skill
 
 ### 1.4. Definitions:
-**Total Quantity:** It is the initial quantity of products entered into the inventory.
-**Excess Quantity:** Products that were not sold and will be published through our web application.
-**Selling Price:** It is the regular price at which the restaurant chain sells its products.
-**Publication Price:** It is the price at which the restaurant chain will sell its products through our website.
-**Waste:** waste materials that are no longer needed and are thrown away.
-**Food:** ​things that people or animals eat.
-**Chain restaurants:** a place where you can buy and eat a meal.
-**Waste Management:** is the process of preventing food surplus and, if surplus occurs, selling or donating it.
-**Economic Losses:** refer to the reduction in financial value or revenue resulting from inefficiencies, waste, or adverse events in a business or economic system.
-**Expiration Date:** refers to the date after which a product is considered no longer safe to use or consume.
-**Daily Production:** refers to the amount of goods or products manufactured or prepared each day.
+**Total Quantity:** It is the initial quantity of products entered into the inventory.    
+**Excess Quantity:** Products that were not sold and will be published through our web application.    
+**Selling Price:** It is the regular price at which the restaurant chain sells its products.    
+**Publication Price:** It is the price at which the restaurant chain will sell its products through our website.    
+**Waste:** waste materials that are no longer needed and are thrown away.    
+**Food:** ​things that people or animals eat.    
+**Chain restaurants:** a place where you can buy and eat a meal.    
+**Waste Management:** is the process of preventing food surplus and, if surplus occurs, selling or donating it.    
+**Economic Losses:** refer to the reduction in financial value or revenue resulting from inefficiencies, waste, or adverse events in a business or economic system.    
+**Expiration Date:** refers to the date after which a product is considered no longer safe to use or consume.    
+**Daily Production:** refers to the amount of goods or products manufactured or prepared each day.    
 
 ### 2. References:
-* https://community.listopro.com/flask-vs-django/#:~:text=Desventajas%20de%20Django&text=Toda%20la%20flexibilidad%20y%20capacidad,autenticaci%C3%B3n%20de%20usuarios%20y%20seguridad.
-* https://openwebinars.net/blog/empezando-hacer-queries-con-django/
-* https://www.oxfordlearnersdictionaries.com/spellcheck/english/?q=Excess+feed
+* https://community.listopro.com/flask-vs-django/#:~:text=Desventajas%20de%20Django&text=Toda%20la%20flexibilidad%20y%20capacidad,autenticaci%C3%B3n%20de%20usuarios%20y%20seguridad.    
+* https://openwebinars.net/blog/empezando-hacer-queries-con-django/    
+* https://www.oxfordlearnersdictionaries.com/spellcheck/english/?q=Excess+feed    
 
 ### 3. Specific requirements
 ### 3.1. External interfaces
