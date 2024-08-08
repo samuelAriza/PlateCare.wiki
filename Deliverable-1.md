@@ -25,17 +25,24 @@ PantryPal consists of five modules: Access, Inventory, Sales, Analysis, and Pers
 * **Restaurant Chains:** Can access the Access, Inventory, Sales, and Analysis modules via a web interface. In the Access module, they need to register and log in; in the Inventory module, they can add, edit, or delete products; in the Sales module, they can list products; and in the Analysis module, they can view charts.
 * **Foundations:** Can access the Access and Sales modules via a web interface. In the Access module, they need to register and log in, and in the Sales module, they can view products and add those products to the cart at no cost.
 * **Consumers:** Access the Sales module via a web interface, where they can view products and add them to the cart.
-**c) Hardware Interfaces:** No specific hardware interfaces are required, as the application runs on a web server and is accessed through web browsers.
 
-**d) Software Interfaces:** Internal Django APIs, Django ORM for interacting with the database (SQLite), and the OpenAI API for simulating data.
+**c) Hardware Interfaces:**    
+No specific hardware interfaces are required, as the application runs on a web server and is accessed through web browsers.
 
-**e) Communication Interfaces:** Uses the HTTPS protocol to ensure secure communication between the web server (where Django is deployed) and user browsers.
+**d) Software Interfaces:**    
+Internal Django APIs, Django ORM for interacting with the database (SQLite), and the OpenAI API for simulating data.
 
-**f) Memory:** The Sales module requires approximately 2 GB of RAM on the server to handle up to 1,000 simultaneous orders, depending on the configuration of the Django server.
+**e) Communication Interfaces:**    
+Uses the HTTPS protocol to ensure secure communication between the web server (where Django is deployed) and user browsers.
 
-**g) Operations:** In the Access module, users register and log in; in the Inventory module, they add, edit, or delete products; in the Sales module, they list products; in the Analysis module, they view charts; and in the Persistence module, they manage data storage.
+**f) Memory:**    
+The Sales module requires approximately 2 GB of RAM on the server to handle up to 1,000 simultaneous orders, depending on the configuration of the Django server.
 
-**h) Site Adaptation Requirements:** Given that the primary purpose of the project is academic, besides configuring dependencies using a virtual environment, no additional specific configurations are required for deploying the web application.
+**g) Operations:**    
+In the Access module, users register and log in; in the Inventory module, they add, edit, or delete products; in the Sales module, they list products; in the Analysis module, they view charts; and in the Persistence module, they manage data storage.
+
+**h) Site Adaptation Requirements:**    
+Given that the primary purpose of the project is academic, besides configuring dependencies using a virtual environment, no additional specific configurations are required for deploying the web application.
 ### 1.3.2. Product functions
 * Create account and verify credentials.
 * Add, edit, or delete products in the inventory.
