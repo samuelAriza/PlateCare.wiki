@@ -14,7 +14,37 @@
 ### 3.3. Usability requirements
 ### 3.4. Performance requirements
 ### 3.5. Logical database requirements
-* Types of information used by various functions
+* Types of Information Used by Various Functions:
+
+** Food Information: Name, type, expiration date, quantity, and price.
+* Chain Restaurant Information: Address, name, NIT, description, amount of food produced, and amount of food published in the sale module.
+* Customer Information: Names.
+* Foundation Information: Names.
+* Purchase Information: Date, name of the food, price, company from which the food came, and payment details.
+* Donation Information: Date, company from which the donation came, and the name of the foundation receiving the donation.
+
+* Frequency of Use:
+
+Chain Restaurant Details: Provided once. Food production and sales are updated daily.
+Customer and Foundation Information: Provided once.
+Purchase Information: Used once at the moment of purchase confirmation.
+Donation Information: Used once at the moment of donation confirmation.
+Accessing Capabilities:
+
+Chain Restaurant Administrators: Can access and update food information.
+Customers: Can view and purchase food.
+Foundations: Can view available products for donation and request quantities.
+Data Entities and Their Relationships:
+
+Chain Restaurants: Related to food types they produce and customer purchases.
+Customers: Related to food types they buy and chain restaurants through their purchases.
+Foundations: Related to chain restaurants through donations received.
+Integrity Constraints:
+
+Food Items: Must include quantity, price, name, type, category, and expiration date. Cannot be published or added without this information.
+Chain Restaurants: Must provide NIT, name, email, and address for registration.
+Foundations: Must provide name and address for registration.
+
 ### 3.6. Design constraints
 ### 4. Video
 ### 5. Project management
