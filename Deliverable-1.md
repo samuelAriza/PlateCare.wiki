@@ -5,7 +5,25 @@
 ### 1.3.1. Product perspective
 ### 1.3.2. Product functions
 ### 1.3.3. User characteristics
-### 1.3.4. Limitations
+### 1.3.4. Limitations:
+Regulatory policies:
+* must comply with local regulations related to food donation, food safety, and e-commerce.
+
+Hardware limitations:
+* The application must be optimized to function efficiently on servers with minimal specifications to ensure good performance and acceptable response times even in environments with limited resources.
+
+Audit functions: 
+* The application must include an audit system that records all sales and donation transactions, ensuring that data can be reviewed to comply with transparency and social responsibility policies.
+
+Control functions: 
+* PantryPal must implement strict access controls, allowing only authorized chain restaurant administrators to modify prices, quantities, and donation options.
+
+Criticality of the application:
+* PantryPal is essential for reducing food waste in chain restaurants; any service interruption could result in lost opportunities to sell or donate food.
+
+Physical/mental considerations: 
+* The PantryPal interface must be accessible, with an intuitive design that facilitates use by employees with varying levels of technological skill
+
 ### 1.4. Definitions:
 Total Quantity: It is the initial quantity of products entered into the inventory.
 Excess Quantity: Products that were not sold and will be published through our web application.
