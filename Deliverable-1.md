@@ -98,38 +98,46 @@ The three types of users, including restaurant chain administrators, foundation 
 ### 3.2. Functions
 ### 3.3. Usability requirements
 ### 3.4. Performance requirements
-### 3.5. Logical database requirements
-**Types of Information Used by Various Functions:** 
-* **Food Information:** Name, type, expiration date, quantity, and price.
-* **Chain Restaurant Information:** Address, name, NIT, description.
-* **Inventory:** amount of food produced, amount of food left over.
-* **Sales:** amount of food published.
-* **Customer Information:** Names.
-* **Foundation Information:** Names.
-* **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
-* **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.    
-**Frequency of Use:**
-* **Chain Restaurant Details:** Provided once. 
-* **Inventory:** Food production is updated daily.
-* **Sales:** sales are updated daily.
-* **Customer and Foundation Information:** Provided once.
-* **Purchase Information:** Used once at the moment of purchase confirmation.
-* **Donation Information:** Used once at the moment of donation confirmation.
+### 3.5. Logical database requirements:    
+**DB-01** - The web application shall allow to chain restaurant to login into their account with his email and password    
+* **Types of Information Used:** Email, password    
+* **Frequency of Use:** The password will only be used once at the time of login; while, the email will be available as part of the restaurant information.    
+* **Access Capabilities:** The restaurant will obtain full access to its information, as well as the ability to update it.    
+* **Data entities and Relationships:**chain restaurant (entity)    
+* **Integrity constraints:** Every chain restaurant registered shall have a unique email in order to avoid duplicate information.    
+* **Data retention requirements:** The information shall remain in the database at least until the account has been eliminated.
 
-**Accessing Capabilities:**
-* **Chain Restaurant Administrators:** Can access and update food information in the inventory or in the sales.
-* **Customers:** Can view and purchase food in the sales.
-* **Foundations:** Can view available products for donation and request quantities.
+**DB-02** - The web application shall allow to the chain restaurant administrator to add (inventory), publish (sales module), update or delete food in the inventory or sales module.    
+* **Types of Information Used:** Food name, quantity, price, expiration date, category, type (Donation or sale) in case of publishing the food.    
+* **Frequency of Use:** The information is required every time that the administrator wants to add, update, or delete a food in these modules.    
+* **Access Capabilities:** The administrator can manage the chain restaurant inventory as well as the sales module.        
+* **Data entities and Relationships:** The chain restaurant administrator is related to the inventory and sales module, as well as these are related to the food.       
+* **Integrity constraints:** The food cannot be published without information.    
+* **Data retention requirements:** The inventory information will remain indefinitely at least that the administrator delete the food, while the sales module information will be retained for about 3 months in order to create the graphs.    
 
-**Data Entities and Their Relationships:**
-* **Chain Restaurants:** Related to food types they produce, customer purchases, the inventory in which they store the food and the salew where they published the food to sell.
-* **Customers:** Related to food types they buy and chain restaurants through their purchases.
-* **Foundations:** Related to chain restaurants through donations received.
+**DB-03** - The web application shall allow customers to see the sales module where they can buy the published food.    
+* **Types of Information Used:** Food name, price, category, expiration date, quantity, customer name, payment information.    
+* **Frequency of Use:** This information is used during about one hour, once a day before the chain restaurant close.    
+* **Access Capabilities:** The customer can only view and buy the published food in the sales module, but cannot edit or delete the food information.    
+* **Data entities and Relationships:** The customer is related to the sales module, which is also related to the food, and the customer is connected to the chain restaurant through the sales module.    
+* **Integrity constraints:** The customer can only see the information about the food whose type is "sale" without the complete payment information, he cannot buy the food
+* **Data retention requirements:** The information will remain for about 3 months in order to create graphs.
 
-**Integrity Constraints:**
-* **Food Items:** Must include quantity, price, name, type, category, and expiration date. Cannot be published or added without this information.
-* **Chain Restaurants:** Must provide NIT, name, email, and address for registration.
-* **Foundations:** Must provide name and address for registration.
+**DB-04** - The database shall store the required information for the implementation of the analytics graphs.    
+* **Types of Information Used:** Amount of food sold, amount of food left over, amount of food produced    
+* **Frequency of Use:** Every time the administrator wants to see the restaurant's statistics.    
+* **Access Capabilities:** Only the administrator can see the graphics.
+* **Data entities and Relationships:** This analytics module is related to the sales and inventory modules.
+* **Integrity constraints:** Without a selected variable, the web application cannot create the graph.
+* **Data retention requirements:** This information will remain in the database for about 3 months.
+
+**DB-05** - The database shall store the information about the food which is sold     
+* **Types of Information Used:** food name, price, date, quantity, category.    
+* **Frequency of Use:** Everytime when a food is sold.    
+* **Access Capabilities:** Only the administrator can see what food is sold
+* **Data entities and Relationships:** Its related with the sales module and the administrator.
+* **Integrity constraints:** This information can only be stored automatically when the payment is already complete.
+* **Data retention requirements:** The information will remain for about 3 months in order to create graphs.
 
 ### 3.6. Design constraints:
 **must be developed using the technologies and tools provided by Django. This implies that:**
