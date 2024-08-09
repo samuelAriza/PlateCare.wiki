@@ -1,4 +1,4 @@
-## 1. Introduction
+# 1. Introduction
 ## 1.1. Purpose
 Reduce food waste by connecting consumers with chain restaurants that offer surplus food at low prices. If these foods are not sold, they will be donated to foundations to support those most in need.
 ## 1.2. Scope
@@ -88,17 +88,17 @@ The three types of users, including restaurant chain administrators, foundation 
 **Expiration Date:** refers to the date after which a product is considered no longer safe to use or consume.    
 **Daily Production:** refers to the amount of goods or products manufactured or prepared each day.    
 
-## 2. References:
+# 2. References:
 * https://community.listopro.com/flask-vs-django/#:~:text=Desventajas%20de%20Django&text=Toda%20la%20flexibilidad%20y%20capacidad,autenticaci%C3%B3n%20de%20usuarios%20y%20seguridad.    
 * https://openwebinars.net/blog/empezando-hacer-queries-con-django/    
 * https://www.oxfordlearnersdictionaries.com/spellcheck/english/?q=Excess+feed    
 
-## 3. Specific requirements
-### 3.1. External interfaces
-### 3.2. Functions
-### 3.3. Usability requirements
-### 3.4. Performance requirements
-### 3.5. Logical database requirements:    
+# 3. Specific requirements
+## 3.1. External interfaces
+## 3.2. Functions
+## 3.3. Usability requirements
+## 3.4. Performance requirements
+## 3.5. Logical database requirements:    
 **DB-01** - The web application shall allow to chain restaurant to login into their account with his email and password    
 * **Types of Information Used:** Email, password    
 * **Frequency of Use:** The password will only be used once at the time of login; while, the email will be available as part of the restaurant information.    
@@ -149,5 +149,5 @@ The three types of users, including restaurant chain administrators, foundation 
 **Lack of time and experience. This implies that:**
 * There is a need to quickly adapt to new job methodologies to develop a functional web application within a short timeframe. This constraint may affect the quality of the design and implementation of the application.
 
-## 4. Video
-## 5. Project management
+# 4. Video
+# 5. Project management
