@@ -101,12 +101,13 @@ The three types of users, including restaurant chain administrators, foundation 
 ### 3.5. Logical database requirements
 **Types of Information Used by Various Functions:** 
 * **Food Information:** Name, type, expiration date, quantity, and price.
-* **Chain Restaurant Information:** Address, name, NIT, description, amount of food produced, and amount of food published in the sale module.
+* **Chain Restaurant Information:** Address, name, NIT, description.
+* **Inventory:**amount of food produced, amount of food left over.
+* **Sales:**amount of food published.
 * **Customer Information:** Names.
 * **Foundation Information:** Names.
 * **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
 * **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.
-
 **Frequency of Use:**
 * **Chain Restaurant Details:** Provided once. Food production and sales are updated daily.
 * **Customer and Foundation Information:** Provided once.
