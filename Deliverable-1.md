@@ -109,7 +109,9 @@ The three types of users, including restaurant chain administrators, foundation 
 * **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
 * **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.
 **Frequency of Use:**
-* **Chain Restaurant Details:** Provided once. Food production and sales are updated daily.
+* **Chain Restaurant Details:** Provided once. 
+* **Inventory:** Food production is updated daily.
+* **Sales:** sales are updated daily.
 * **Customer and Foundation Information:** Provided once.
 * **Purchase Information:** Used once at the moment of purchase confirmation.
 * **Donation Information:** Used once at the moment of donation confirmation.
