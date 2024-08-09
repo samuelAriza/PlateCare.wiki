@@ -1,5 +1,5 @@
-### 1. Introduction
-### 1.1. Purpose
+# 1. Introduction
+## 1.1. Purpose
 Reduce food waste by connecting consumers with chain restaurants that offer surplus food at low prices. If these foods are not sold, they will be donated to foundations to support those most in need.
 ### 1.2. Scope
 **Access module:**  
