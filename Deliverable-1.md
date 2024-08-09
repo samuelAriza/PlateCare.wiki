@@ -107,7 +107,7 @@ The three types of users, including restaurant chain administrators, foundation 
 * **Customer Information:** Names.
 * **Foundation Information:** Names.
 * **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
-* **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.
+* **Donation Information:** Date, company from which the donation came, and the name of the foundation receiving the donation.    
 **Frequency of Use:**
 * **Chain Restaurant Details:** Provided once. 
 * **Inventory:** Food production is updated daily.
@@ -117,12 +117,12 @@ The three types of users, including restaurant chain administrators, foundation 
 * **Donation Information:** Used once at the moment of donation confirmation.
 
 **Accessing Capabilities:**
-* **Chain Restaurant Administrators:** Can access and update food information.
-* **Customers:** Can view and purchase food.
+* **Chain Restaurant Administrators:** Can access and update food information in the inventory or in the sales.
+* **Customers:** Can view and purchase food in the sales.
 * **Foundations:** Can view available products for donation and request quantities.
 
 **Data Entities and Their Relationships:**
-* **Chain Restaurants:** Related to food types they produce and customer purchases.
+* **Chain Restaurants:** Related to food types they produce, customer purchases, the inventory in which they store the food and the salew where they published the food to sell.
 * **Customers:** Related to food types they buy and chain restaurants through their purchases.
 * **Foundations:** Related to chain restaurants through donations received.
 
