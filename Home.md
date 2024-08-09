@@ -1,7 +1,7 @@
 ##### Team members:
-* Samuel Andrés Ariza Gómez. 
-* Valentina Benitez Zapata.
-* Darieth Farid Sánchez Velásquez.
+1. Samuel Andrés Ariza Gómez. 
+2. Valentina Benitez Zapata.
+3. Darieth Farid Sánchez Velásquez.
 ##### Product Vision Board:
 [[img/Product Vision Board 1.png]]
 ##### Domain Model.
