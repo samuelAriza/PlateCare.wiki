@@ -75,7 +75,7 @@ The three types of users, including restaurant chain administrators, foundation 
 **Physical/mental considerations:** 
 * The PantryPal interface must be accessible, with an intuitive design that facilitates use by employees with varying levels of technological skill
 
-### 1.4. Definitions:
+## 1.4. Definitions:
 **Total Quantity:** It is the initial quantity of products entered into the inventory.    
 **Excess Quantity:** Products that were not sold and will be published through our web application.    
 **Selling Price:** It is the regular price at which the restaurant chain sells its products.    
@@ -88,12 +88,12 @@ The three types of users, including restaurant chain administrators, foundation 
 **Expiration Date:** refers to the date after which a product is considered no longer safe to use or consume.    
 **Daily Production:** refers to the amount of goods or products manufactured or prepared each day.    
 
-### 2. References:
+## 2. References:
 * https://community.listopro.com/flask-vs-django/#:~:text=Desventajas%20de%20Django&text=Toda%20la%20flexibilidad%20y%20capacidad,autenticaci%C3%B3n%20de%20usuarios%20y%20seguridad.    
 * https://openwebinars.net/blog/empezando-hacer-queries-con-django/    
 * https://www.oxfordlearnersdictionaries.com/spellcheck/english/?q=Excess+feed    
 
-### 3. Specific requirements
+## 3. Specific requirements
 ### 3.1. External interfaces
 ### 3.2. Functions
 ### 3.3. Usability requirements
@@ -139,7 +139,7 @@ The three types of users, including restaurant chain administrators, foundation 
 * **Integrity constraints:** This information can only be stored automatically when the payment is already complete.
 * **Data retention requirements:** The information will remain for about 3 months in order to create graphs.
 
-### 3.6. Design constraints:
+## 3.6. Design constraints:
 **must be developed using the technologies and tools provided by Django. This implies that:**
 * The application must follow Django's Model-Template-View (MTV) pattern. Database interactions must be conducted through Django's ORM, HTML generation must use Django's template system.
 
@@ -149,5 +149,5 @@ The three types of users, including restaurant chain administrators, foundation 
 **Lack of time and experience. This implies that:**
 * There is a need to quickly adapt to new job methodologies to develop a functional web application within a short timeframe. This constraint may affect the quality of the design and implementation of the application.
 
-### 4. Video
-### 5. Project management
+## 4. Video
+## 5. Project management
