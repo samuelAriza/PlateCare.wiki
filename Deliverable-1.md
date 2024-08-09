@@ -103,7 +103,7 @@ The three types of users, including restaurant chain administrators, foundation 
 * **Types of Information Used:** Email, password    
 * **Frequency of Use:** The password will only be used once at the time of login; while, the email will be available as part of the restaurant information.    
 * **Access Capabilities:** The restaurant will obtain full access to its information, as well as the ability to update it.    
-* **Data entities and Relationships:**chain restaurant (entity)    
+* **Data entities and Relationships:** chain restaurant (entity)    
 * **Integrity constraints:** Every chain restaurant registered shall have a unique email in order to avoid duplicate information.    
 * **Data retention requirements:** The information shall remain in the database at least until the account has been eliminated.
 
