@@ -102,8 +102,8 @@ The three types of users, including restaurant chain administrators, foundation 
 **Types of Information Used by Various Functions:** 
 * **Food Information:** Name, type, expiration date, quantity, and price.
 * **Chain Restaurant Information:** Address, name, NIT, description.
-* **Inventory:**amount of food produced, amount of food left over.
-* **Sales:**amount of food published.
+* **Inventory:** amount of food produced, amount of food left over.
+* **Sales:** amount of food published.
 * **Customer Information:** Names.
 * **Foundation Information:** Names.
 * **Purchase Information:** Date, name of the food, price, company from which the food came, and payment details.
