@@ -373,7 +373,7 @@ After logging in, the inventory module shall provide the restaurant chain admin 
 **[PR-1]**
 The system shall support up to 500 concurrent users accessing the sales module without degradation in performance during peak hours.
 
-**[PR-2] **
+**[PR-2]**
 The analytics module must be able to handle up to 500 simultaneous requests for generating charts (e.g., pie or bar) without exceeding a response time of 10 seconds per request.
 
 **[PR-3]**
