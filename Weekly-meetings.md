@@ -38,6 +38,19 @@
 **Are there any obstacles in the way?:**
 
 ## Weekly 4: 08-08-2024.
+### Valentina Benitez Zapata
+**What did you do last week?:** I completed the purpose and scope for the first deliverable.
+**What are you going to do this week?:** I am going to code the first requirement, which involves adding products to the inventory.
+**Are there any obstacles in the way?:** We have some questions about the first deliverable.
+### Darieth Farid Sánchez Velásquez  
+**What did you do last week?:**    
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**
+
 ## Weekly 5: 15-08-2024.
 ## Weekly 6: 22-08-2024.
 ## Weekly 7: 29-08-2024.
