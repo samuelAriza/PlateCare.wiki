@@ -6,8 +6,8 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**
+**What are you going to do this week?:** Suggest potential real-world problems that can be addressed through a web application, along with possible solutions that could be implemented, with the goal of selecting a project to develop.   
+**Are there any obstacles in the way?:** There were difficulties in selecting the problem to address and the potential functional solutions to implement, as discrepancies arose between the identified problems and the proposed solutions.
 
 ## Weekly 2: 25-07-2024
 ### Valentina Benitez Zapata
