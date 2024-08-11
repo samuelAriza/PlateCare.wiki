@@ -19,9 +19,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**
+**What did you do last week?:** To finalize, together with the team, the problem to be addressed and propose ideas for potential solutions through a web application.  
+**What are you going to do this week?:** I am going to draft the functional requirements for our web application.    
+**Are there any obstacles in the way?:** There were issues with using the functional requirements template, which made it difficult to draft the requirements correctly.
 
 ## Weekly 3: 01-08-2024
 ### Valentina Benitez Zapata
