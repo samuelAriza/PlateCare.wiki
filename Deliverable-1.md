@@ -146,7 +146,7 @@ Allows users to create a new account or log in to an existing account using thei
 - **For Account Creation:** "Account successfully created" or "Email already in use."
 - **For Login:** "Login successful" or "Invalid email or password."
 
-**2.**
+**2.**    
 **Name of Item:** Product Management Interface  
 **Description of Purpose:**  
 Allows admins to add, edit, or delete products in the inventory, including name, category, quantity, and sale price.
@@ -184,7 +184,7 @@ System processes "Add Product," "Edit Product," or "Delete Product" commands.
 **End Messages:**  
 "Product successfully added," "Product updated," or "Product deleted."
 
-**3.**
+**3.**    
 **Name of Item:** Product Listing Interface  
 **Description of Purpose:**  
 Allows admins to list products for sale or donation, specifying quantity, listing price, availability time, and type.
@@ -222,7 +222,7 @@ System processes "List Product" or "Update Listing" commands.
 **End Messages:**  
 "Product successfully listed" or "Error in listing product."
 
-**4.**
+**4.**    
 **Name of Item:** Data Visualization Interface  
 **Description of Purpose:**  
 Displays charts and reports generated from inventory and sales data to help reduce food waste.
@@ -260,7 +260,7 @@ System processes "Generate Chart" or "Filter Data" commands.
 **End Messages:**  
 "Chart generated successfully" or "No data available."
 
-**5. Persistence Module**
+**5. Persistence Module**    
 **Name of Item:** Data Management Interface  
 **Description of Purpose:**  
 Manages storage and retrieval of records, including creation, updating, and deletion of data.
