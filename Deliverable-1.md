@@ -438,4 +438,3 @@ The system shall maintain an uptime of 90% during normal operational hours, with
 * There is a need to quickly adapt to new job methodologies to develop a functional web application within a short timeframe. This constraint may affect the quality of the design and implementation of the application.
 
 # 4. Video
-# 5. Project management
