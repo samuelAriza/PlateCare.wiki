@@ -1,44 +1,41 @@
 ## Weekly 1: 18-07-2024
-### Valentina Benitez Zapata
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
-### Darieth Farid Sánchez Velásquez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
-### Samuel Andrés Ariza Gómez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**
+### Valentina Benitez Zapata  
+**What are you going to do this week?:** Choose the project we are going to develop. 
+**Are there any obstacles in the way?:** The entire team does not agree on the project's topic.   
+### Darieth Farid Sánchez Velásquez   
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**
 
 ## Weekly 2: 25-07-2024
 ### Valentina Benitez Zapata
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
-### Darieth Farid Sánchez Velásquez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
+**What did you do last week?:** The team reached an agreement on the project's topic.  
+**What are you going to do this week?:** I am going to create the Product Vision Board.  
+**Are there any obstacles in the way?:** The weekly meetings last about two hours, and we do not reach any agreements. 
+### Darieth Farid Sánchez Velásquez  
+**What did you do last week?:**
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**
 
 ## Weekly 3: 01-08-2024
 ### Valentina Benitez Zapata
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
-### Darieth Farid Sánchez Velásquez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**    
+**What did you do last week?:** I made the Product Vision Board.   
+**What are you going to do this week?:** I am going to write the introduction for the first deliverable.   
+**Are there any obstacles in the way?:** We do not have the requirements to start coding.  
+### Darieth Farid Sánchez Velásquez  
+**What did you do last week?:**
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?**    
-**What are you going to do this week?**    
-**Are there any obstacles in the way?**
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**
 
 ## Weekly 4: 08-08-2024.
 ## Weekly 5: 15-08-2024.
