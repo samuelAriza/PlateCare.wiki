@@ -48,9 +48,8 @@
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
 **What did you do last week?:** Define all functional requirements, list usability and performance requirements, and prioritize each of the functional requirements. 
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**
-
+**What are you going to do this week?:** Begin developing the requirement assigned for this sprint, which enables the chain restaurant admins to publish products specifying the quantity, price, availability duration, and type   
+**Are there any obstacles in the way?:** Organize the branches for development and manage Git Flow for the team.
 ## Weekly 5: 15-08-2024.
 ## Weekly 6: 22-08-2024.
 ## Weekly 7: 29-08-2024.
