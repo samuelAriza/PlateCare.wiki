@@ -97,7 +97,7 @@ The three types of users, including restaurant chain administrators, foundation 
 ## 3.1. External interfaces
 **Modules**
 
-**1.**
+**1.**    
 **Name of Item:** User Account Management Interface  
 **Description of Purpose:** 
 Allows users to create a new account or log in to an existing account using their email and password.
