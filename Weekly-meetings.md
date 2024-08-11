@@ -3,8 +3,8 @@
 **What are you going to do this week?:** Choose the project we are going to develop.    
 **Are there any obstacles in the way?:** The entire team does not agree on the project's topic.   
 ### Darieth Farid Sánchez Velásquez   
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What are you going to do this week?:** To investigate problems that we can solve through a web application.    
+**Are there any obstacles in the way?:** Even though we had numerous proposals, we could not decide on one.
 ### Samuel Andrés Ariza Gómez  
 **What are you going to do this week?:** Suggest potential real-world problems that can be addressed through a web application, along with possible solutions that could be implemented, with the goal of selecting a project to develop.   
 **Are there any obstacles in the way?:** There were difficulties in selecting the problem to address and the potential functional solutions to implement, as discrepancies arose between the identified problems and the proposed solutions.
@@ -15,9 +15,9 @@
 **What are you going to do this week?:** I am going to create the Product Vision Board.  
 **Are there any obstacles in the way?:** The weekly meetings last about two hours, and we do not reach any agreements. 
 ### Darieth Farid Sánchez Velásquez  
-**What did you do last week?:**    
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Focus on one of the proposals and investigate further to determine how feasible it would be to develop a web application as a solution.    
+**What are you going to do this week?:** I am going to create the domain model
+**Are there any obstacles in the way?:** there were some misunderstandings, and some important information was not included.    
 ### Samuel Andrés Ariza Gómez
 **What did you do last week?:** To finalize, together with the team, the problem to be addressed and propose ideas for potential solutions through a web application.  
 **What are you going to do this week?:** I am going to draft the functional requirements for our web application.    
@@ -29,9 +29,9 @@
 **What are you going to do this week?:** I am going to write the introduction for the first deliverable.   
 **Are there any obstacles in the way?:** We do not have the requirements to start coding.  
 ### Darieth Farid Sánchez Velásquez  
-**What did you do last week?:**    
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** I made the domain model.    
+**What are you going to do this week?:** I am going to do the logical database requirements, references, limitations, definitions and design constraints.    
+**Are there any obstacles in the way?:** After receiving feedback, I had to remake the domain model with the necessary corrections.    
 ### Samuel Andrés Ariza Gómez
 **What did you do last week?:** Consolidate the list of potential functional requirements for evaluation and refinement.  
 **What are you going to do this week?:** Evaluate and refine the functional requirements with the team.    
@@ -43,22 +43,178 @@
 **What are you going to do this week?:** I am going to code the first requirement, which involves adding products to the inventory.    
 **Are there any obstacles in the way?:** We have some questions about the first deliverable.
 ### Darieth Farid Sánchez Velásquez  
-**What did you do last week?:**    
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** I finished to do the logical database requirements, references, limitations, definitions and design constraints.    
+**What are you going to do this week?:** Start coding the requirement that allows only products of the "sale" type to be visible to the customer.   
+**Are there any obstacles in the way?:** During the creation of the first deliverable, I had to redo the logical requirements of the database based on the structure of previous deliverables provided by the professor.
 ### Samuel Andrés Ariza Gómez
 **What did you do last week?:** Define all functional requirements, list usability and performance requirements, and prioritize each of the functional requirements. 
 **What are you going to do this week?:** Begin developing the requirement assigned for this sprint, which enables the chain restaurant admins to publish products specifying the quantity, price, availability duration, and type   
-**Are there any obstacles in the way?:** Organize the branches for development and manage Git Flow for the team.
+**Are there any obstacles in the way?:** Organize the branches for development and manage Git Flow for the team.    
+
 ## Weekly 5: 15-08-2024.
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
 ## Weekly 6: 22-08-2024.
-## Weekly 7: 29-08-2024.
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**     
+
+## Weekly 7: 29-08-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
 ## Weekly 8: 05-09-2024.
-## Weekly 9: 12-09-2024.
-## Weekly 10: 19-09-2024.
-## Weekly 11: 26-09-2024.
-## Weekly 12: 10-10-2024.
-## Weekly 13: 17-10-2024.
-## Weekly 14: 24-10-2024.
-## Weekly 15: 31-10-2024.
-## Weekly 16: 07-11-2024.
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 9: 12-09-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**       
+
+## Weekly 10: 19-09-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 11: 26-09-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 12: 10-10-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**     
+
+## Weekly 13: 17-10-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 14: 24-10-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 15: 31-10-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+
+## Weekly 16: 07-11-2024.    
+### Valentina Benitez Zapata       
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Darieth Farid Sánchez Velásquez        
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
+### Samuel Andrés Ariza Gómez    
+**What did you do last week?:**  
+**What are you going to do this week?:**    
+**Are there any obstacles in the way?:**    
