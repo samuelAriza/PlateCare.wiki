@@ -47,7 +47,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?:**  
+**What did you do last week?:** Define all functional requirements, list usability and performance requirements, and prioritize each of the functional requirements. 
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**
 
