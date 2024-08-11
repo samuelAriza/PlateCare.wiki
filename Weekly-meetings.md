@@ -33,9 +33,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**
+**What did you do last week?:** Consolidate the list of potential functional requirements for evaluation and refinement.  
+**What are you going to do this week?:** Evaluate and refine the functional requirements with the team.    
+**Are there any obstacles in the way?:** The requirements were not drafted correctly due to issues with the provided template.
 
 ## Weekly 4: 08-08-2024.
 ### Valentina Benitez Zapata
