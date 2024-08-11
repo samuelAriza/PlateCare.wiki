@@ -6,7 +6,7 @@
 **What are you going to do this week?:** To investigate problems that we can solve through a web application.    
 **Are there any obstacles in the way?:** Even though we had numerous proposals, we could not decide on one.
 ### Samuel Andrés Ariza Gómez  
-**What are you going to do this week?:** Suggest potential real-world problems that can be addressed through a web application, along with possible solutions that could be implemented, with the goal of selecting a project to develop.   
+**What are you going to do this week?:** Suggest potential real-world problems that can be addressed through a web application, along with possible solutions that could be implemented, with the goal of selecting a project to develop.      
 **Are there any obstacles in the way?:** There were difficulties in selecting the problem to address and the potential functional solutions to implement, as discrepancies arose between the identified problems and the proposed solutions.
 
 ## Weekly 2: 25-07-2024
@@ -16,7 +16,7 @@
 **Are there any obstacles in the way?:** The weekly meetings last about two hours, and we do not reach any agreements. 
 ### Darieth Farid Sánchez Velásquez  
 **What did you do last week?:** Focus on one of the proposals and investigate further to determine how feasible it would be to develop a web application as a solution.    
-**What are you going to do this week?:** I am going to create the domain model
+**What are you going to do this week?:** I am going to create the domain model    
 **Are there any obstacles in the way?:** there were some misunderstandings, and some important information was not included.    
 ### Samuel Andrés Ariza Gómez
 **What did you do last week?:** To finalize, together with the team, the problem to be addressed and propose ideas for potential solutions through a web application.  
