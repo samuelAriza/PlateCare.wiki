@@ -1,16 +1,17 @@
-#### Weekly 1: 18-07-2024.
-**Valenyina Benitez Zapata**
-**What did you do last week?**
-**What are you going to do this week?**
-**Are there any obstacles in the way?**
-**Valenyina Benitez Zapata**
-**What did you do last week?**
-**What are you going to do this week?**
-**Are there any obstacles in the way?**
-**Valenyina Benitez Zapata**
-**What did you do last week?**
-**What are you going to do this week?**
-**Are there any obstacles in the way?**
+### Weekly 1: 18-07-2024.
+#### Valentina Benitez Zapata
+**What did you do last week?**    
+**What are you going to do this week?**    
+**Are there any obstacles in the way?**    
+#### Valenyina Benitez Zapata
+**What did you do last week?**    
+**What are you going to do this week?**    
+**Are there any obstacles in the way?**    
+#### Valenyina Benitez Zapata
+**What did you do last week?**    
+**What are you going to do this week?**    
+**Are there any obstacles in the way?**    
+
 #### Weekly 2: 25-07-2024.
 #### Weekly 3: 01-08-2024.
 #### Weekly 4: 08-08-2024.
