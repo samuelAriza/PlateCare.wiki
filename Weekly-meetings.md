@@ -47,7 +47,7 @@
 **What are you going to do this week?:** Start coding the requirement that allows only products of the "sale" type to be visible to the customer.   
 **Are there any obstacles in the way?:** During the creation of the first deliverable, I had to redo the logical requirements of the database based on the structure of previous deliverables provided by the professor.
 ### Samuel Andrés Ariza Gómez
-**What did you do last week?:** Define all functional requirements, list usability and performance requirements, and prioritize each of the functional requirements. 
+**What did you do last week?:** Define all functional requirements, list usability and performance requirements, and prioritize each of the functional requirements.    
 **What are you going to do this week?:** Begin developing the requirement assigned for this sprint, which enables the chain restaurant admins to publish products specifying the quantity, price, availability duration, and type.       
 **Are there any obstacles in the way?:** Organize the branches for development and manage Git Flow for the team.    
 
