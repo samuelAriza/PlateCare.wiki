@@ -23,7 +23,7 @@
 * Foundations can receive one or several donations, but each donation is associated with a single foundation.
 3. Relationships:  
 [[img/Domain Model.jpeg]]
-4. High Level Design    
+## High Level Design    
 ![HighLevelDesign](https://github.com/user-attachments/assets/8256cf1e-74ce-4973-9057-15bc9e5f423a)
 
 
