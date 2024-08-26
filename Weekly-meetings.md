@@ -71,9 +71,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Create mockups to have a clear idea of the design of our web application.    
+**What are you going to do this week?:** Make the necessary corrections to the high-level design, plan the assignment of the next requirements to be developed, start coding them, and improve the web page design based on the mockups.       
+**Are there any obstacles in the way?:** No    
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
