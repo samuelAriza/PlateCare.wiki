@@ -57,9 +57,9 @@
 **What are you going to do this week?:** Improve the database structure and adapt the inventory functions to these improvements.
 **Are there any obstacles in the way?:** We still haven’t managed to coordinate properly.
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:** Finished the requirement for the customer view.
-**What are you going to do this week?:** Improve the database structure and begin developing to the next requirement.
-**Are there any obstacles in the way?:** There were some problems with the connection to the other team's functionality.
+**What did you do last week?:** Finished the requirement for the customer view.    
+**What are you going to do this week?:** Improve the database structure and begin developing to the next requirement.    
+**Are there any obstacles in the way?:** There were some problems with the connection to the other team's functionality.    
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
