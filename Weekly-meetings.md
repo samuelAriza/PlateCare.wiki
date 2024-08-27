@@ -61,9 +61,10 @@
 **What are you going to do this week?:** Improve the database structure and begin developing to the next requirement.    
 **Are there any obstacles in the way?:** There were some problems with the connection to the other team's functionality.    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finalize the requirement related to product posting, allowing the restaurant chain administrator to specify the quantity, posting price, availability time, and posting type (donation or sale). Additionally, conduct individual tests as well as integrated tests with the other functionalities agreed upon for Sprint 1, using multiple real-world use cases. 
+**What are you going to do this week?:** Finalize the specification of the requirements to be developed for the upcoming sprint and begin the development of the delegated functionalities.   
+**Are there any obstacles in the way?:** 
+There is a slight issue of misalignment among the team members, which is affecting the development of the corresponding functionalities. It is essential to overcome this problem quickly    
 
 ## Weekly 6: 22-08-2024.
 ### Valentina Benitez Zapata       
@@ -75,9 +76,9 @@
 **What are you going to do this week?:** Make the necessary corrections to the high-level design, plan the assignment of the next requirements to be developed, start coding them, and improve the web page design based on the mockups.       
 **Are there any obstacles in the way?:** No    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**     
+**What did you do last week?:** Begin the development of the delegated requirements for the upcoming sprint.  
+**What are you going to do this week?:** Complete the development of the delegated requirements for the upcoming sprint and improve the visual structure and design of the application.   
+**Are there any obstacles in the way?:** It does not report.
 
 ## Weekly 7: 29-08-2024.    
 ### Valentina Benitez Zapata       
