@@ -85,9 +85,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Discuss the new requirements to be developed and start working on the component diagram, database diagram, deployment diagram, and finish developing the mockup.     
+**What are you going to do this week?:**   Start with the development of the shopping cart and separate the code into modules.    
+**Are there any obstacles in the way?:**    No    
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
