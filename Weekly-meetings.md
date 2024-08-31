@@ -53,15 +53,15 @@
 
 ## Weekly 5: 15-08-2024.
 ### Valentina Benitez Zapata       
-**What did you do last week?:** I finished all the CRUD operations for the inventory and started the user registration requirement.
-**What are you going to do this week?:** Improve the database structure and adapt the inventory functions to these improvements.
-**Are there any obstacles in the way?:** We still haven’t managed to coordinate properly.
+**What did you do last week?:** I finished all the CRUD operations for the inventory and started the user registration requirement.    
+**What are you going to do this week?:** Improve the database structure and adapt the inventory functions to these improvements.    
+**Are there any obstacles in the way?:** We still haven’t managed to coordinate properly.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:** Finished the requirement for the customer view.    
 **What are you going to do this week?:** Improve the database structure and begin developing to the next requirement.    
 **Are there any obstacles in the way?:** There were some problems with the connection to the other team's functionality.    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:** Finalize the requirement related to product posting, allowing the restaurant chain administrator to specify the quantity, posting price, availability time, and posting type (donation or sale). Additionally, conduct individual tests as well as integrated tests with the other functionalities agreed upon for Sprint 1, using multiple real-world use cases. 
+**What did you do last week?:** Finalize the requirement related to product posting, allowing the restaurant chain administrator to specify the quantity, posting price, availability time, and posting type (donation or sale). Additionally, conduct individual tests as well as integrated tests with the other functionalities agreed upon for Sprint 1, using multiple real-world use cases.     
 **What are you going to do this week?:** Finalize the specification of the requirements to be developed for the upcoming sprint and begin the development of the delegated functionalities.   
 **Are there any obstacles in the way?:** There is a slight issue of misalignment among the team members, which is affecting the development of the corresponding functionalities. It is essential to overcome this problem quickly    
 
