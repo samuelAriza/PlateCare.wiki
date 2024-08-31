@@ -67,9 +67,9 @@
 
 ## Weekly 6: 22-08-2024.
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Create the data model.    
+**What are you going to do this week?:** Create and modify the Django models to match the data model.    
+**Are there any obstacles in the way?:** The delivery of the initial requirements needs to be adjusted based on the corrections to the data model.       
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:** Create mockups to have a clear idea of the design of our web application.    
 **What are you going to do this week?:** Make the necessary corrections to the high-level design, plan the assignment of the next requirements to be developed, start coding them, and improve the web page design based on the mockups.       
@@ -81,13 +81,13 @@
 
 ## Weekly 7: 29-08-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Correct the Django models.    
+**What are you going to do this week?:** Modify the code to separate product creation from adding products to the inventory.       
+**Are there any obstacles in the way?:** We are taking too long to adjust the delivery of the initial requirements.        
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:** Discuss the new requirements to be developed and start working on the component diagram, database diagram, deployment diagram, and finish developing the mockup.     
 **What are you going to do this week?:**   Start with the development of the shopping cart and separate the code into modules.    
-**Are there any obstacles in the way?:**    No    
+**Are there any obstacles in the way?:** No.     
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
