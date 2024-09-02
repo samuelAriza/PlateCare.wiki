@@ -51,7 +51,7 @@
 **What are you going to do this week?:** Begin developing the requirement assigned for this sprint, which enables the chain restaurant admins to publish products specifying the quantity, price, availability duration, and type.       
 **Are there any obstacles in the way?:** Organize the branches for development and manage Git Flow for the team.    
 
-## Weekly 5: 15-08-2024.
+## Weekly 5: 22-08-2024.
 ### Valentina Benitez Zapata       
 **What did you do last week?:** I finished all the CRUD operations for the inventory and started the user registration requirement.    
 **What are you going to do this week?:** Improve the database structure and adapt the inventory functions to these improvements.    
@@ -59,13 +59,13 @@
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:** Finished the requirement for the customer view.    
 **What are you going to do this week?:** Improve the database structure and begin developing to the next requirement.    
-**Are there any obstacles in the way?:** There were some problems with the connection to the other team's functionality.    
+**Are there any obstacles in the way?:** There were some issues with the connection to the functionality of the other team members.
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** Finalize the requirement related to product posting, allowing the restaurant chain administrator to specify the quantity, posting price, availability time, and posting type (donation or sale). Additionally, conduct individual tests as well as integrated tests with the other functionalities agreed upon for Sprint 1, using multiple real-world use cases.     
 **What are you going to do this week?:** Finalize the specification of the requirements to be developed for the upcoming sprint and begin the development of the delegated functionalities.   
 **Are there any obstacles in the way?:** There is a slight issue of misalignment among the team members, which is affecting the development of the corresponding functionalities. It is essential to overcome this problem quickly    
 
-## Weekly 6: 22-08-2024.
+## Weekly 6: 29-08-2024.
 ### Valentina Benitez Zapata       
 **What did you do last week?:** Create the data model.    
 **What are you going to do this week?:** Create and modify the Django models to match the data model.    
@@ -79,7 +79,7 @@
 **What are you going to do this week?:** Complete the development of the delegated requirements for the upcoming sprint and improve the visual structure and design of the application.   
 **Are there any obstacles in the way?:** It does not report.
 
-## Weekly 7: 29-08-2024.    
+## Weekly 7: 05-09-2024.    
 ### Valentina Benitez Zapata       
 **What did you do last week?:** Correct the Django models.    
 **What are you going to do this week?:** Modify the code to separate product creation from adding products to the inventory.       
@@ -93,7 +93,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 
-## Weekly 8: 05-09-2024.
+## Weekly 8: 12-09-2024.
 ### Valentina Benitez Zapata       
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -107,7 +107,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 
-## Weekly 9: 12-09-2024.    
+## Weekly 9: 19-09-2024.    
 ### Valentina Benitez Zapata       
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -121,7 +121,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**       
 
-## Weekly 10: 19-09-2024.    
+## Weekly 10: 26-09-2024.    
 ### Valentina Benitez Zapata       
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -135,7 +135,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 
-## Weekly 11: 26-09-2024.    
+## Weekly 11: 03-10-2024.    
 ### Valentina Benitez Zapata       
 **What did you do last week?:**  
 **What are you going to do this week?:**    
