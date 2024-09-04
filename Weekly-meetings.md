@@ -89,9 +89,9 @@
 **What are you going to do this week?:** Start with the development of the shopping cart and separate the code into modules.    
 **Are there any obstacles in the way?:** No.     
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Continue with the development and validation of the requirements assigned for Sprint 2, ensuring that the established quality and functionality criteria are met. 
+**What are you going to do this week?:** Develop the component diagram for the web application, detailing the structure and interactions between the various modules and services. 
+**Are there any obstacles in the way?:** It does not report.    
 
 ## Weekly 8: 12-09-2024.
 ### Valentina Benitez Zapata       
