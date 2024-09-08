@@ -21,6 +21,8 @@
 
 ## Generated Order
 
+![Order](https://github.com/user-attachments/assets/0908a492-9004-44db-8fc2-acbd6507202a)
+
 ## Restaurant chain home (Can edit or delete published products)    
 ![Edit or delete published product](https://github.com/user-attachments/assets/9c9f1fbc-bf8a-4498-a098-3b433aa7e670)
 
