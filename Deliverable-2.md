@@ -11,7 +11,8 @@
 ![Sign up](https://github.com/user-attachments/assets/fd43eab0-3741-4a6e-8bc2-16039ed9edc6)
 
 ## Home (Customers can only see the products on sale, and foundations can only see the donated ones).
-![Home](https://github.com/user-attachments/assets/3946c1fe-98c8-4846-a001-2bdbcfc8fb28)
+![home](https://github.com/user-attachments/assets/664294d7-17e1-4880-add7-400df6dcb1b7)
+
 
 ## Add productos into the shopping cart
 ![Add to cart](https://github.com/user-attachments/assets/a9ed0b21-56ac-43e9-b450-f49062c04aa9)
