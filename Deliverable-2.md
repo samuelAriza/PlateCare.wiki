@@ -4,9 +4,40 @@
 ## 1.2. Component Diagram 
 ## 1.3. Data Model    
 ![DatabaseDiagram (2)](https://github.com/user-attachments/assets/50556bb1-4f12-4d63-804b-1bd1f1949a9f)
-# 2. Mockups
+# 2. Mockups    
+## Log in
+![log in](https://github.com/user-attachments/assets/33b476ab-b016-4d3a-bfc8-2d02b62b6966)    
+## Sign up    
+![Sign up](https://github.com/user-attachments/assets/fd43eab0-3741-4a6e-8bc2-16039ed9edc6)
+
+## Home (Customers can only see the products on sale, and foundations can only see the donated ones).
+![Home](https://github.com/user-attachments/assets/3946c1fe-98c8-4846-a001-2bdbcfc8fb28)
+
+## Add productos into the shopping cart
+![Add to cart](https://github.com/user-attachments/assets/a9ed0b21-56ac-43e9-b450-f49062c04aa9)
+
+## Shopping cart view   
+![shopping cart](https://github.com/user-attachments/assets/17106ef6-93d8-4236-9db2-9eac05d3d4d6)
+
+## Generated Order
+
+## Restaurant chain home (Can edit or delete published products)    
+![Edit or delete published product](https://github.com/user-attachments/assets/9c9f1fbc-bf8a-4498-a098-3b433aa7e670)
+
+## Inventory (The first step is to create the products that they sell).    
+![create product](https://github.com/user-attachments/assets/2410a8d3-238b-4a40-9206-4913330dfef2)
+
+## Inventory (After creating the products, they add them to the inventory with the quantity produced that day).     
+![add product](https://github.com/user-attachments/assets/7740e49f-7612-4ac5-a6d4-cc0562bab908)
+
+## Analysis    
+![Analysis](https://github.com/user-attachments/assets/e8827945-2e38-41b0-ace7-06bf38403573)
+
+
 # 3. Repository
 # 4. Video
+
+
 
 
 
