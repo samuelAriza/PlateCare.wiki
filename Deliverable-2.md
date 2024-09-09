@@ -2,6 +2,20 @@
 ## 1.1. Deployment Diagram
 ![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
 ## 1.2. Component Diagram 
+![Copy of ComponentDiagram (2)](https://github.com/user-attachments/assets/5d7d9b9a-d1af-41cb-9948-2f3766b2c7fb)
+### 1.2.1 inventory_module (Inventory Module)
+This module manages the lifecycle of products within the system, allowing users to create, edit, view, delete, and publish products. It handles the available products and enables custom users to manage product publications.
+
+Main Functions:
+- Create products
+- Edit products
+- View products
+- Delete products
+- Publish products
+- Delete published products
+
+
+
 ## 1.3. Data Model    
 ![DatabaseDiagram (2)](https://github.com/user-attachments/assets/50556bb1-4f12-4d63-804b-1bd1f1949a9f)
 # 2. Mockups    
