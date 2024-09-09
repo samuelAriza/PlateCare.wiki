@@ -14,6 +14,40 @@ Main Functions:
 - Publish products
 - Delete published products
 
+### 1.2.2 analysis_module (Analysis Module)
+
+This module provides analysis and graphical visualizations of published products. It also generates custom charts that users can download or view on the platform. It depends on the inventory module to retrieve products in stock and on the sales module to access published products in order to generate useful reports for users.
+
+Main Functions:
+- Download charts
+- Display custom charts
+- Display general analysis charts
+
+### 1.2.3 sales_module (Sales Module)
+
+This module handles the sales of published products, allowing users to add products to a shopping cart, generate purchase orders, and view or edit products in the cart. It includes a subcomponent called Shopping cart, which manages the products added for purchase.
+
+Main Functions:
+- Add products
+- Delete products
+- Generate orders
+- View products
+- Edit products in the shopping cart
+
+### 1.2.4 access_module (Access Module)
+
+This module manages user access to the system, allowing new users to register and existing users to authenticate (sign in). It relies on custom users to control access to the system and manage interactions with other modules.
+
+Main Functions:
+- User registration
+- User authentication (sign in)
+
+### 1.2.5 Dependency Descriptions:
+
+- Product: This is the main entity managed by the inventory module. It is also required by the analysis module to generate reports and visualizations.
+- Published_Product: This entity represents the products that have been published from the inventory module. These products can be analyzed in the analysis module and sold through the sales module.
+- Order: This is an entity generated within the sales module when a user completes a purchase of a published product.
+- Custom_User: This entity is created within the access module and contains the relevant information about the registered users. It is required by the inventory module, analysis module, and sales module to control access to various views in the application.
 
 
 ## 1.3. Data Model    
