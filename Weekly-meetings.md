@@ -103,9 +103,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:** Continue developing and testing the delegated requirements for Sprint 2, while integrating them with the other requirements assigned and developed by the other team members, in addition to the first version of the component diagram design.  
-**What are you going to do this week?:** Complete the component diagram and start finalizing the delegated requirements for Sprint 2.  
-**Are there any obstacles in the way?:** It does not report.    
+**What did you do last week?:**
+**What are you going to do this week?:**  
+**Are there any obstacles in the way?:**    
 
 ## Weekly 9: 19-09-2024.    
 ### Valentina Benitez Zapata       
