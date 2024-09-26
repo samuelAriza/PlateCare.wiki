@@ -3,6 +3,11 @@
 ## 1.2. Component Diagram 
 ## 1.3. Data Model 
 # 2. Corporate Image  
+## 2.1 Logo
+![logo](https://github.com/user-attachments/assets/0253feb2-6aeb-45a3-91b8-a7d883c23786)
+## 2.2 Color palette
+![paleta_de_colores](https://github.com/user-attachments/assets/a56905f7-ac80-49e1-bc5e-95161b5e726e)
+
 # 3. Repository
 https://github.com/samuelAriza/PantryPal
 # 4. Video
