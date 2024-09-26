@@ -3,7 +3,6 @@
 ## 1.2. Component Diagram 
 ## 1.3. Data Model 
 # 2. Corporate Image  
-# 2. Mockups    
 # 3. Repository
 https://github.com/samuelAriza/PantryPal
 # 4. Video
