@@ -95,9 +95,9 @@
 
 ## Weekly 8: 12-09-2024.
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Assign the requirements for the second delivery.    
+**What are you going to do this week?:** Plan the interaction with the shopping cart.        
+**Are there any obstacles in the way?:** No.   
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -109,9 +109,9 @@
 
 ## Weekly 9: 19-09-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Save the shopping cart information in LocalStorage.    
+**What are you going to do this week?:** Finish developing the shopping cart functionality.    
+**Are there any obstacles in the way?:** No.       
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -123,9 +123,9 @@
 
 ## Weekly 10: 26-09-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Plan and make the presentation for the second delivery requirements.    
+**What are you going to do this week?:** Develop the third workshop.    
+**Are there any obstacles in the way?:** No.     
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -137,9 +137,9 @@
 
 ## Weekly 11: 03-10-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Motivated by the second part of the workshop, I did some additional research on artificial intelligence.    
+**What are you going to do this week?:** Start developing my requirement.      
+**Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
