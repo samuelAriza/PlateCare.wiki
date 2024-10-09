@@ -151,9 +151,9 @@
 
 ## Weekly 12: 10-10-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Add missing features to the shopping cart.    
+**What are you going to do this week?:** Improve the functionality of the shopping cart.      
+**Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
