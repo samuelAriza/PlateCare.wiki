@@ -103,9 +103,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**
-**What are you going to do this week?:**  
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Develop the component diagram for the web application.
+**What are you going to do this week?:** Review the requirements for presenting the functionalities planned for sprint 2 and prepare the pitch.
+**Are there any obstacles in the way?:** It does not report.   
 
 ## Weekly 9: 19-09-2024.    
 ### Valentina Benitez Zapata       
@@ -117,9 +117,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**       
+**What did you do last week?:** Complete the development and testing of the requirements for presenting the functionalities outlined for sprint 2 and prepare the pitch. 
+**What are you going to do this week?:** Research information and tools to significantly enhance the analysis module.    
+**Are there any obstacles in the way?:** No.      
 
 ## Weekly 10: 26-09-2024.    
 ### Valentina Benitez Zapata       
@@ -145,9 +145,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Research information and tools to significantly optimize the analysis module, taking into account the specified requirements related to it. 
+**What are you going to do this week?:** Start developing and implementing the improvements in the analysis module.   
+**Are there any obstacles in the way?:** No.
 
 ## Weekly 12: 10-10-2024.    
 ### Valentina Benitez Zapata       
@@ -159,9 +159,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**     
+**What did you do last week?:** Start developing and implementing the improvements in the analysis module.
+**What are you going to do this week?:** Redesign the component diagram taking into account the updates made since sprint 2, and specify the slogan for our project.   
+**Are there any obstacles in the way?:** No
 
 ## Weekly 13: 17-10-2024.    
 ### Valentina Benitez Zapata       
