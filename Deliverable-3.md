@@ -28,7 +28,7 @@ This module handles the sales of published products, allowing users to add produ
 - edit_products was replaced by update_product_quantity.
 - show_orders was added.
 
-### access_module (Access Module)
+### 1.2.4 access_module (Access Module)
 This module manages user access to the system, allowing new users to register and existing users to authenticate (sign in). It relies on custom users to control access to the system and manage interactions with other modules.
 
 - register was replaced by sign_up.
