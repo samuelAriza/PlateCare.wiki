@@ -4,6 +4,35 @@ Same diagram as deliverable 2.
 
 ## 1.2. Component Diagram
 ![component drawio (1)](https://github.com/user-attachments/assets/f9d835c5-ec70-42c7-becf-6d8db86796b4)
+Changes made to the system's main functions will be highlighted, emphasizing the most relevant updates and additions across different modules. These changes include the replacement of existing functions with new implementations or names and the incorporation of new functions.
+### 1.2.1 inventory_module (Inventory Module)
+This module manages the lifecycle of products within the system, allowing users to create, edit, view, delete, and publish products. It handles the available products and enables custom users to manage product publications.
+
+The following functions were added:
+- add_product_function
+- add_product_view
+- Search_products_suggestions
+- edit_product_add_product
+- show_add_product
+
+### 1.2.2 analysis_module (Analysis Module)
+This module provides analysis and graphical visualizations of published products. It also generates custom charts that users can download or view on the platform. It depends on the inventory module to retrieve products in stock and on the sales module to access published products in order to generate useful reports for users.
+
+- display_custom_charts was replaced by customize_chart.
+
+### 1.2.3 sales_module (Sales Module)
+This module handles the sales of published products, allowing users to add products to a shopping cart, generate purchase orders, and view or edit products in the cart. It includes a subcomponent called Shopping cart, which manages the products added for purchase.
+
+- generate_order was replaced by buy_order.
+- view_products was replaced by show_shopping_cart.
+- edit_products was replaced by update_product_quantity.
+- show_orders was added.
+
+### access_module (Access Module)
+This module manages user access to the system, allowing new users to register and existing users to authenticate (sign in). It relies on custom users to control access to the system and manage interactions with other modules.
+
+- register was replaced by sign_up.
+- login_view was added.
 
 ## 1.3. Data Model 
 Same diagram as deliverable 2.
