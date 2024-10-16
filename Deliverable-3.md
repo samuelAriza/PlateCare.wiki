@@ -1,8 +1,8 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 Same diagram as deliverable 2.
-## 1.2. Component Diagram 
-Same diagram as deliverable 2.
+![component drawio](https://github.com/user-attachments/assets/d8354270-9c3c-4ca0-b483-5161325a168d)
+
 ## 1.3. Data Model 
 Same diagram as deliverable 2.
 
