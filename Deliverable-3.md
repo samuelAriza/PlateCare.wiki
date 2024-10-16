@@ -2,7 +2,7 @@
 ## 1.1. Deployment Diagram
 Same diagram as deliverable 2.
 
-## 1.2. Data Model
+## 1.2. Component Diagram
 ![component drawio (1)](https://github.com/user-attachments/assets/f9d835c5-ec70-42c7-becf-6d8db86796b4)
 
 ## 1.3. Data Model 
