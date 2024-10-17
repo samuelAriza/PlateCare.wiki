@@ -8,7 +8,7 @@
 # What should we start doing (process improvements)?   
 
 - Makes code more separated into functions for better scalability and support 
-- Establishing a workflow with Git
+- Establishing a Git workflow
 
 # What should we stop doing (process problems and bottlenecks)?. 
 - It is essential to establish an organized Git workflow, such as Git Flow, that allows us to manage development branches in a structured way. By using this approach, we can ensure that integrations and merges between different branches are done in a controlled manner and without critical interruptions to the main project.
