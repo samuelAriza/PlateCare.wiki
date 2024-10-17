@@ -35,7 +35,7 @@ This module manages user access to the system, allowing new users to register an
 - login_view was added.
 
 ## 1.3. Data Model 
-Same diagram as deliverable 2.
+![DatabaseDiagram (3)](https://github.com/user-attachments/assets/52b33337-45bc-4c00-abb0-64acd1b179bd)
 
 # 2. Corporate Image  
 ## 2.1 Logo
