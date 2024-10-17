@@ -37,7 +37,7 @@ This module manages user access to the system, allowing new users to register an
 ## 1.3. Data Model 
 ![DatabaseDiagram (3)](https://github.com/user-attachments/assets/52b33337-45bc-4c00-abb0-64acd1b179bd)
 
-In the data model, the Cart_product table was modified, the Order table was added, and three tables were removed: Purchase, Cart_Product_Shopping_Cart, and Shopping_Cart.
+In the data model, the Cart_product table was modified, the Order table was added, and three tables were removed, Purchase, Cart_Product_Shopping_Cart and Shopping_Cart.
 
 # 2. Corporate Image  
 ## 2.1 Logo
