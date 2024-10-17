@@ -11,4 +11,4 @@
 - Establishing a Git workflow
 
 # What should we stop doing (process problems and bottlenecks)?. 
-- It is essential to establish an organized Git workflow, such as Git Flow, that allows us to manage development branches in a structured way. By using this approach, we can ensure that integrations and merges between different branches are done in a controlled manner and without critical interruptions to the main project.
+- It is crucial to stop merging directly into the main branch, as this can generate problems that are difficult to solve. Instead, use specific branches for development and testing, making sure that all code goes through a review and validation process before integrating it into the main branch.
