@@ -43,7 +43,13 @@ Same diagram as deliverable 2.
 ## 2.2 Slogan
 From the table to the world: PlateCare reduces, shares, and transforms.
 ## 2.3 Color palette
-![paleta_de_colores](https://github.com/user-attachments/assets/a56905f7-ac80-49e1-bc5e-95161b5e726e)
+![paleta_de_colores](https://github.com/user-attachments/assets/a56905f7-ac80-49e1-bc5e-95161b5e726e)  
+## 2.4 Integration of corporate image in the application web
+![Captura de pantalla 2024-10-16 223712](https://github.com/user-attachments/assets/79dbce87-862e-4774-8fc6-6530804f9006)    
+![Captura de pantalla 2024-10-16 223823](https://github.com/user-attachments/assets/f603aa1b-781c-43fa-872c-d5d04999ea39)
+![Captura de pantalla 2024-10-16 223942](https://github.com/user-attachments/assets/918cdb1f-71c4-47ee-a5e1-475397c1b915)
+![Captura de pantalla 2024-10-16 223934](https://github.com/user-attachments/assets/49a44692-4cf1-4858-9f33-5a473af40ea7)
+
 
 # 3. Repository
 https://github.com/samuelAriza/PantryPal
