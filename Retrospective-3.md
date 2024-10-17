@@ -10,4 +10,4 @@
 - Makes code more separated into functions for better scalability and support 
 
 # What should we stop doing (process problems and bottlenecks)?. 
-- Actually, unlike previous deliveries, in this one we had the opportunity to apply what we had learned and we did not present any time-consuming problems.
+- It is essential to establish an organized Git workflow, such as Git Flow, that allows us to manage development branches in a structured way. By using this approach, we can ensure that integrations and merges between different branches are done in a controlled manner and without critical interruptions to the main project.
