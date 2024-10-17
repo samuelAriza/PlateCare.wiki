@@ -5,6 +5,9 @@
 
 - Continue delegating the requirements and tasks with a reasonable timeframe, so that the established requirements can be met.
 
-# What should we start doing (process improvements)?    
+# What should we start doing (process improvements)?   
+
+- Makes code more separated into functions for better scalability and support 
 
 # What should we stop doing (process problems and bottlenecks)?. 
+- 
