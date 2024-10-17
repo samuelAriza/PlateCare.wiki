@@ -41,6 +41,7 @@ Same diagram as deliverable 2.
 ## 2.1 Logo
 ![logo](https://github.com/user-attachments/assets/0253feb2-6aeb-45a3-91b8-a7d883c23786)
 ## 2.2 Slogan
+From the table to the world: PlateCare reduces, shares, and transforms.
 ## 2.3 Color palette
 ![paleta_de_colores](https://github.com/user-attachments/assets/a56905f7-ac80-49e1-bc5e-95161b5e726e)
 
