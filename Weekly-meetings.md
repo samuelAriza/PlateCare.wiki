@@ -99,9 +99,9 @@
 **What are you going to do this week?:** Plan the interaction with the shopping cart.        
 **Are there any obstacles in the way?:** No.   
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:**  Make a better modularization of the code.    
+**What are you going to do this week?:**  Start to developing the access module after change requirements with my classmate.      
+**Are there any obstacles in the way?:**  No.    
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** Develop the component diagram for the web application.
 **What are you going to do this week?:** Review the requirements for presenting the functionalities planned for sprint 2 and prepare the pitch.
@@ -113,9 +113,9 @@
 **What are you going to do this week?:** Finish developing the shopping cart functionality.    
 **Are there any obstacles in the way?:** No.       
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Investigating how django's default login works.    
+**What are you going to do this week?:** Implement new classes inheriting from the default django login.       
+**Are there any obstacles in the way?:** No. 
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** Complete the development and testing of the requirements for presenting the functionalities outlined for sprint 2 and prepare the pitch. 
 **What are you going to do this week?:** Research information and tools to significantly enhance the analysis module.    
@@ -127,9 +127,9 @@
 **What are you going to do this week?:** Develop the third workshop.    
 **Are there any obstacles in the way?:** No.     
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finalize the implementation of user creation as chain restaurants and foundations and the correct authentication.
+**What are you going to do this week?:** To raise new requirements needed for the project.
+**Are there any obstacles in the way?:** No.  
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** Research information and tools to significantly optimize the analysis module, taking into account the specified requirements related to it.   
 **What are you going to do this week?:** Start developing and implementing the improvements in the analysis module.      
@@ -141,9 +141,9 @@
 **What are you going to do this week?:** Start developing my requirement.      
 **Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** after having stated the requirement for the generation of an order, we start to investigate how the interaction is.    
+**What are you going to do this week?:** Start developing the requirement.        
+**Are there any obstacles in the way?:** No. 
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** The development and integration of the defined requirements for this sprint were started. 
 **What are you going to do this week?:** I am going to finalize and test the functionalities developed for this sprint 3.    
@@ -155,9 +155,9 @@
 **What are you going to do this week?:** Improve the functionality of the shopping cart.      
 **Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** the modal was made containing a summary of the products to be purchased as well as the total price.
+**What are you going to do this week?:** Choose the institutional colors and create the logo, to be applied to the web application.
+**Are there any obstacles in the way?:** No.
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:** Finalize and test the developed functionalities, as well as integrate with the functionalities developed by the other team members.
 **What are you going to do this week?:** Redesign the component diagram taking into account the updates made since sprint 2, and specify the slogan for our project.   
