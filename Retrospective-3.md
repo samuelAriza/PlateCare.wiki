@@ -10,4 +10,4 @@
 - Makes code more separated into functions for better scalability and support 
 
 # What should we stop doing (process problems and bottlenecks)?. 
-- 
+- Actually, unlike previous deliveries, in this one we had the opportunity to apply what we had learned and we did not present any time-consuming problems.
