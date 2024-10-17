@@ -131,9 +131,9 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Research information and tools to significantly optimize the analysis module, taking into account the specified requirements related to it.   
+**What are you going to do this week?:** Start developing and implementing the improvements in the analysis module.      
+**Are there any obstacles in the way?:**  No.  
 
 ## Weekly 11: 03-10-2024.    
 ### Valentina Benitez Zapata       
@@ -145,8 +145,8 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:** Research information and tools to significantly optimize the analysis module, taking into account the specified requirements related to it. 
-**What are you going to do this week?:** Start developing and implementing the improvements in the analysis module.   
+**What did you do last week?:** The development and integration of the defined requirements for this sprint were started. 
+**What are you going to do this week?:** I am going to finalize and test the functionalities developed for this sprint 3.    
 **Are there any obstacles in the way?:** No.
 
 ## Weekly 12: 10-10-2024.    
@@ -159,7 +159,7 @@
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:** Start developing and implementing the improvements in the analysis module.
+**What did you do last week?:** Finalize and test the developed functionalities, as well as integrate with the functionalities developed by the other team members.
 **What are you going to do this week?:** Redesign the component diagram taking into account the updates made since sprint 2, and specify the slogan for our project.   
 **Are there any obstacles in the way?:** No
 
