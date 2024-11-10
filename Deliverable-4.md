@@ -1,9 +1,23 @@
 # 1. Project requirements
 | Requirement identifier | Requirement | Developed (Yes / No) |
 |-----------|-----------|-----------|
-| Fila 1, Columna 1 | Fila 1, Columna 2 | Fila 1, Columna 3 |
-| Fila 2, Columna 1 | Fila 2, Columna 2 | Fila 2, Columna 3 |
-| Fila 3, Columna 1 | Fila 3, Columna 2 | Fila 3, Columna 3 |
+| [RF-1] | (Sprint 3: Download graphs) The analytics module could provide the restaurant chain admin with the ability to download the charts. | Yes |
+| [RF-2] | (Sprint 4: Remove published products) After publishing products, the sales module shall provide the restaurant chain admin with the ability to delete the published products. | Yes |
+| [RF-3] | (Sprint 2: Remove products from inventory) After adding products, the inventory module shall provide the restaurant chain admin with the ability to delete products from the inventory. | Yes |
+| [RF-4] | (Sprint 3: Remove products from cart) After adding products, the sales module shall provide the consumer with the ability to delete products from the shopping cart. | Yes |
+| [RF-5] | (Sprint 2: Log in) After registering, the system shall provide the user with the ability to log in to their specific account. | Yes |
+| [RF-6] | (Sprint 2: Register) The system shall provide the user with the ability to register a new account only if they do not have one. | Yes |
+| [RF-7] | (Sprint 3: Customize graphs) After logging in, the analytics module could provide the restaurant chain admin with the ability to see the selected chart (pie or bar) and variables. | Yes |
+| [RF-8] | (Sprint 4: View graph by category) After logging in, the analytics module shall provide the restaurant chain admin with the ability to see a chart showing the quantity of products sold in each category. | Yes |
+| [RF-9] | (Sprint 3: View published products graph) After logging in, the analytics module shall provide the restaurant chain admin with the ability to see a chart showing the percentage of products sold, donated, and wasted from the products added to the inventory module. | Yes |
+| [RF-10] | (Sprint 2: Add products to cart (foundation)) After logging in, the sales module shall provide the foundation with the ability to add the products to the shopping cart by specifying the required quantity. | Yes |
+| [RF-11] | (Sprint 2: Add products to cart (consumer)) The sales module shall provide the consumer with the ability to add products to the shopping cart by specifying the required quantity. | Yes |
+| [RF-12] | (Sprint 2: View products (foundation)) The sales module shall provide the foundation’s admin with the ability to see only donation-type products. | Yes |
+| [RF-13] | (Sprint 1: View products (consumer)) The sales module shall provide the consumer with the ability to see only sale-type products, along with the available quantity, price, and availability time. | Yes |
+| [RF-14] | (Sprint 1: Publish products) The sales module shall provide the restaurant chain admin with the ability to publish the products by specifying the quantity, publication price, availability time, and type (donation or sale). | Yes |
+| [RF-15] | (Sprint 1: Add products to inventory) After logging in, the inventory module shall provide the restaurant chain admin with the ability to add the products to the inventory by specifying the category, quantity, and price. | Yes |
+| [RF-16] | (Sprint 3: Complete purchase) | Yes |
+| [RF-17] | (Sprint 4: Create the restaurant branches) | Yes |
 # 2. Infographic
 # 3. System design
 ## 3.1. Deployment View
