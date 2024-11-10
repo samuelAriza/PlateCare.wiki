@@ -18,7 +18,10 @@
 | [RF-15] | (Sprint 1: Add products to inventory) After logging in, the inventory module shall provide the restaurant chain admin with the ability to add the products to the inventory by specifying the category, quantity, and price. | Yes |
 | [RF-16] | (Sprint 3: Complete purchase) | Yes |
 | [RF-17] | (Sprint 4: Create the restaurant branches) | Yes |
+
 # 2. Infographic
+![PlateCare](https://github.com/user-attachments/assets/9992542b-5236-4ea4-8447-585dde94b8a6)
+
 # 3. System design
 ## 3.1. Deployment View
 ## 3.2. Implementation View
