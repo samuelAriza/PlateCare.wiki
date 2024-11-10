@@ -165,9 +165,9 @@
 
 ## Weekly 13: 17-10-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finish my requirement for the third delivery.      
+**What are you going to do this week?:** Present the pitch and my requirement for the third sprint.        
+**Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -179,9 +179,9 @@
 
 ## Weekly 14: 24-10-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Prepare the presentation for the third delivery.    
+**What are you going to do this week?:** The infographic of PlateCare.         
+**Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -193,9 +193,9 @@
 
 ## Weekly 15: 31-10-2024.    
 ### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** I made the infographic for the last delivery.     
+**What are you going to do this week?:** I will start the development of my requirement, which consists of removing the published products.        
+**Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -206,15 +206,16 @@
 **Are there any obstacles in the way?:**    
 
 ## Weekly 16: 07-11-2024.    
-### Valentina Benitez Zapata       
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+### Valentina Benitez Zapata
+**What did you do last week?:** I started the development of my requirement.      
+**What are you going to do this week?:** Add the section where the restaurant chain administrator can view and remove products for sale and donation, called "Published products" in the navigation bar.        
+**Are there any obstacles in the way?:** The styles for removing the published products are not being applied correctly.             
 ### Darieth Farid Sánchez Velásquez        
 **What did you do last week?:**  
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
-### Samuel Andrés Ariza Gómez    
+### Samuel Andrés Ariza Gómez 
 **What did you do last week?:**  
 **What are you going to do this week?:**    
 **Are there any obstacles in the way?:**    
+
