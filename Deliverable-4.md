@@ -24,8 +24,10 @@
 
 # 3. System design
 ## 3.1. Deployment View
+![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
 ## 3.2. Implementation View
 ## 3.3. Data Model
+![DatabaseDiagram (3)](https://github.com/user-attachments/assets/52b33337-45bc-4c00-abb0-64acd1b179bd)
 # 4. Usability analysis
 # 5. Future work
 # 6. Repository
