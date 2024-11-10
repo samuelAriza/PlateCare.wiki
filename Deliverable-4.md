@@ -17,7 +17,7 @@
 | [RF-14] | (Sprint 1: Publish products) The sales module shall provide the restaurant chain admin with the ability to publish the products by specifying the quantity, publication price, availability time, and type (donation or sale). | Yes |
 | [RF-15] | (Sprint 1: Add products to inventory) After logging in, the inventory module shall provide the restaurant chain admin with the ability to add the products to the inventory by specifying the category, quantity, and price. | Yes |
 | [RF-16] | (Sprint 3: Complete purchase) After adding products to the shopping cart, the sales module shall provide the consumer and the foundation with the option to complete their purchase. | Yes |
-| [RF-17] | (Sprint 4: Add the restaurant branches) After registering a restaurant chain, the access module will provide the administrator with the option to add the branches. | Yes |
+| [RF-17] | (Sprint 4: Add the restaurant branches) After registering a restaurant chain, the access module shall provide the administrator with the option to add the branches. | Yes |
 
 # 2. Infographic
 ![PlateCare](https://github.com/user-attachments/assets/9992542b-5236-4ea4-8447-585dde94b8a6)
