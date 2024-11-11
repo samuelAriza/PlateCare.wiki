@@ -38,6 +38,7 @@ In the future development of the web application, the following functionalities 
 - **Mystery package system:** Offer mystery product packages, optimizing product distribution without relying on individual customer preferences.
 - **Order pickup map:** Include a map that makes it easier for customers to locate and pick up their orders conveniently.
 - **Notification system:** Implement alerts to notify customers when a restaurant offers specific food items, keeping them informed in real time.
+- Provide the chain restaurant administrator with the ability to edit published products.
 
 # 6. Repository
 https://github.com/samuelAriza/PantryPal
