@@ -169,9 +169,9 @@
 **What are you going to do this week?:** Present the pitch and my requirement for the third sprint.        
 **Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Apply the selected institutional colors and logo in the application, enhance some visual aspects, and fulfill the assigned requirement.    
+**What are you going to do this week?:** Present the assigned requirement and propose a new necessary requirement for the application.    
+**Are there any obstacles in the way?:** No.    
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -183,9 +183,9 @@
 **What are you going to do this week?:** The infographic of PlateCare.         
 **Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Present the achievements of Sprint 3.    
+**What are you going to do this week?:** Assign tasks to each team member.    
+**Are there any obstacles in the way?:** No.
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -197,9 +197,9 @@
 **What are you going to do this week?:** I will start the development of my requirement, which consists of removing the published products.        
 **Are there any obstacles in the way?:** No.    
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Begin testing the application with real users.    
+**What are you going to do this week?:** Start the development of the new proposed requirement, which is based on the selection of branches and the important information they offer for picking up the purchased product.      
+**Are there any obstacles in the way?:** No.
 ### Samuel Andrés Ariza Gómez    
 **What did you do last week?:**  
 **What are you going to do this week?:**    
@@ -211,9 +211,9 @@
 **What are you going to do this week?:** Add the section where the restaurant chain administrator can view and remove products for sale and donation, called "Published products" in the navigation bar.        
 **Are there any obstacles in the way?:** The styles for removing the published products are not being applied correctly.             
 ### Darieth Farid Sánchez Velásquez        
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Address some of the suggestions made by users.    
+**What are you going to do this week?:** Modify the Django models to properly implement the requirement without drastically altering the existing application structure, thereby maintaining good scalability and complete the entire requirement.     
+**Are there any obstacles in the way?:** I encountered some difficulties applying the style in the branch selection section.    
 ### Samuel Andrés Ariza Gómez 
 **What did you do last week?:**  
 **What are you going to do this week?:**    
