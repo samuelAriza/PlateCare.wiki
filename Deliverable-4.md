@@ -27,7 +27,8 @@
 ![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
 ## 3.2. Implementation View
 ## 3.3. Data Model
-![DatabaseDiagram (3)](https://github.com/user-attachments/assets/52b33337-45bc-4c00-abb0-64acd1b179bd)
+![DatabaseDiagram (4)](https://github.com/user-attachments/assets/967209c0-143e-4f43-9bf6-0cdb33d38e01)
+
 # 4. Usability analysis
 # 5. Future work
 # 6. Repository
