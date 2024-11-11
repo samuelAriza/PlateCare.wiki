@@ -30,6 +30,14 @@
 ![DatabaseDiagram (4)](https://github.com/user-attachments/assets/967209c0-143e-4f43-9bf6-0cdb33d38e01)
 
 # 4. Usability analysis
+| Comment / Observation| Possible improvement action| Improvement implementation (Yes / No) |
+|-----------|-----------|-----------|
+| The logo appears to be interactive, showing the option to be clicked; however, when I click on it, no action occurs. | In the sections of the pages where no action is required when clicking the logo, the <a> tag will be removed, leaving only the <img> tag. | Yes. |    
+| I would like to have a section where the restaurants that have sold the most products at reduced prices or have made donations can be displayed. | Add a carousel banner that displays the restaurants with the highest sales or donations, with an option to click and navigate to the products offered by these restaurants. | No|    
+| I would like to have the option to set the web application to a specific language. | Add a dropdown button in the navigation bar that provides the option to choose from multiple languages to translate the page. | No. |
+| I would like additional information about the function of each button or section to appear when hovering over certain buttons. | Use Bootstrap's tooltip feature to display additional information about the button's functionality when hovering over it. | Yes. |
+| I would like additional information about the purpose of each section to be displayed when entering them. | Add text boxes specifying the purpose or functionality of the section the user is currently in. | No. |
+| I would like the text on the home banner to stand out more, as the white font on a light background is not easily visible. | Darken the background and add shadow to the text to make it stand out more and improve readability. | No. |
 # 5. Future work
 In the future development of the web application, the following functionalities could be implemented:
 
