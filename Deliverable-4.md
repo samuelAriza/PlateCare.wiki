@@ -33,11 +33,11 @@
 # 5. Future work
 In the future development of the web application, the following functionalities could be implemented:
 
-- ** Comprehensive payment system: ** Integrate a payment system that includes gateways like PSE, ensuring secure and fast transactions.
-- ** Customer management as registered users: ** Create customer profiles to record personalized information on their purchases, donations, and acquired products, allowing for a detailed and individualized history.
-- ** Mystery package system: ** Offer mystery product packages, optimizing product distribution without relying on individual customer preferences.
-- ** Order pickup map: ** Include a map that makes it easier for customers to locate and pick up their orders conveniently.
-- ** Notification system: ** Implement alerts to notify customers when a restaurant offers specific food items, keeping them informed in real time.
+- **Comprehensive payment system:** Integrate a payment system that includes gateways like PSE, ensuring secure and fast transactions.
+- **Customer management as registered users:** Create customer profiles to record personalized information on their purchases, donations, and acquired products, allowing for a detailed and individualized history.
+- **Mystery package system:** Offer mystery product packages, optimizing product distribution without relying on individual customer preferences.
+- **Order pickup map:** Include a map that makes it easier for customers to locate and pick up their orders conveniently.
+- **Notification system:** Implement alerts to notify customers when a restaurant offers specific food items, keeping them informed in real time.
 
 # 6. Repository
 https://github.com/samuelAriza/PantryPal
