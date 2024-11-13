@@ -25,8 +25,38 @@
 # 3. System design
 ## 3.1. Deployment View
 ![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
+Changes made to the system's main functions will be highlighted, emphasizing the most relevant updates and additions across different modules. These changes include the replacement of existing functions with new implementations or names and the incorporation of new functions.
+
+### 3.1.1 inventory_module (Inventory Module)
+This module manages the lifecycle of products within the system, allowing users to create, edit, view, delete, and publish products. It handles the available products and enables custom users to manage product publications.
+
+- home_restaurant_chain was added
+
+### 3.1.2 analysis_module (Analysis Module)
+This module provides analysis and graphical visualizations of published products. It also generates custom charts that users can download or view on the platform. It depends on the inventory module to retrieve products in stock and on the sales module to access published products in order to generate useful reports for users.
+
+Delete download_chart
+
+### 3.1.3 sales_module (Sales Module)
+This module handles the sales of published products, allowing users to add products to a shopping cart, generate purchase orders, and view or edit products in the cart. It includes a subcomponent called Shopping cart, which manages the products added for purchase.
+
+- show_order_detail was added
+
+
+### 3.1.4 access_module (Access Module)
+This module manages user access to the system, allowing new users to register and existing users to authenticate (sign in). It relies on custom users to control access to the system and manage interactions with other modules.
+
+The following functions were added:
+
+- select_view was 
+- create_branch
+
 ## 3.2. Implementation View
 ![Untitled Diagram drawio](https://github.com/user-attachments/assets/1600b9be-366c-4380-8656-ace12b84fcfc)
+Changes made to the system's main functions will be highlighted, emphasizing the most relevant updates and additions across different modules. These changes include the replacement of existing functions with new implementations or names and the incorporation of new functions.
+
+
+
 ## 3.3. Data Model
 ![DatabaseDiagram (4)](https://github.com/user-attachments/assets/967209c0-143e-4f43-9bf6-0cdb33d38e01)
 
