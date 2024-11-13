@@ -26,6 +26,7 @@
 ## 3.1. Deployment View
 ![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
 ## 3.2. Implementation View
+![Untitled Diagram drawio](https://github.com/user-attachments/assets/1600b9be-366c-4380-8656-ace12b84fcfc)
 ## 3.3. Data Model
 ![DatabaseDiagram (4)](https://github.com/user-attachments/assets/967209c0-143e-4f43-9bf6-0cdb33d38e01)
 
