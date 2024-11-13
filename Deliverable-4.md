@@ -39,7 +39,7 @@ This module manages the lifecycle of products within the system, allowing users 
 ### 3.1.2 analysis_module (Analysis Module)
 This module provides analysis and graphical visualizations of published products. It also generates custom charts that users can download or view on the platform. It depends on the inventory module to retrieve products in stock and on the sales module to access published products in order to generate useful reports for users.
 
-Delete download_chart
+- download_chart was deleted
 
 ### 3.1.3 sales_module (Sales Module)
 This module handles the sales of published products, allowing users to add products to a shopping cart, generate purchase orders, and view or edit products in the cart. It includes a subcomponent called Shopping cart, which manages the products added for purchase.
@@ -55,7 +55,8 @@ The following functions were added:
 - select_view was 
 - create_branch
 
-
+### 3.1.5 Note: 
+The inventory_module provides Wasted_Product to the analysis_module and sale_module components, which depend on it for their operation.
 
 
 ## 3.3. Data Model
