@@ -52,7 +52,7 @@ This module manages user access to the system, allowing new users to register an
 
 The following functions were added:
 
-- select_view was 
+- select_view
 - create_branch
 
 ### 3.1.5 Note: 
