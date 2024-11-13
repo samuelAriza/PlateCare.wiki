@@ -55,7 +55,8 @@ The following functions were added:
 - select_view
 - create_branch
 
-### 3.1.5 Note: 
+### 3.1.5 Note
+The following was added:
 The inventory_module provides Wasted_Product to the analysis_module and sale_module components, which depend on it for their operation.
 
 
