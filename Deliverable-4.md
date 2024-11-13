@@ -27,7 +27,7 @@
 ![class-diagram (2)](https://github.com/user-attachments/assets/51900e89-ce82-43f6-ac52-e0fac080e932)
 
 ## 3.2. Implementation View
-![Untitled Diagram drawio (1)](https://github.com/user-attachments/assets/9144bc5b-7221-4bc2-8689-7baca1dd8f27)
+![Untitled Diagram drawio (2)](https://github.com/user-attachments/assets/0fd2f95a-f4b9-4c51-932e-e3afc0d68dea)
 
 Changes made to the system's main functions will be highlighted, emphasizing the most relevant updates and additions across different modules. These changes include the replacement of existing functions with new implementations or names and the incorporation of new functions.
 
