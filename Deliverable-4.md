@@ -85,4 +85,4 @@ In the future development of the web application, the following functionalities 
 # 6. Repository
 https://github.com/samuelAriza/PantryPal
 # 7. Video
-https://eafit-my.sharepoint.com/:v:/g/personal/saarizag_eafit_edu_co/EU6sOHNxgUdJqlB0HswMjYgBy9G5amCKC2J5BwwhZdUTxw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=T5OMdJ
+https://eafit-my.sharepoint.com/:v:/g/personal/saarizag_eafit_edu_co/EU6sOHNxgUdJqlB0HswMjYgBjSegvB8aW_lnyaOYAcQdRw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aOmK21
