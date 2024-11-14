@@ -61,7 +61,7 @@ The inventory_module provides Wasted_Product to the analysis_module and sale_mod
 
 
 ## 3.3. Data Model
-![DatabaseDiagram (4)](https://github.com/user-attachments/assets/967209c0-143e-4f43-9bf6-0cdb33d38e01)
+![DatabaseDiagram (5)](https://github.com/user-attachments/assets/16f77fea-74bc-462c-87a6-0126c878d3a2)
 
 # 4. Usability analysis
 | Comment / Observation| Possible improvement action| Improvement implementation (Yes / No) |
