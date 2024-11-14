@@ -173,9 +173,9 @@
 **What are you going to do this week?:** Present the assigned requirement and propose a new necessary requirement for the application.    
 **Are there any obstacles in the way?:** No.    
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Develop and test the requirements for sprint 4, ensuring all functionalities met the defined specifications.  
+**What are you going to do this week?:** Continue developing the sprint 4 requirements, as well as refining and testing them. Begin initial updates to the component diagram to reflect new functionalities   
+**Are there any obstacles in the way?:** No.
 
 ## Weekly 14: 24-10-2024.    
 ### Valentina Benitez Zapata       
@@ -187,9 +187,9 @@
 **What are you going to do this week?:** Assign tasks to each team member.    
 **Are there any obstacles in the way?:** No.
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finalize the development of the sprint 4 requirements and complete their testing. Update the component diagram to reflect the latest changes. 
+**What are you going to do this week?:** Make final adjustments to the component diagram, ensuring it aligns with all recent updates. Begin preparing the content and structure for the pitch presentation.    
+**Are there any obstacles in the way?:** No.   
 
 ## Weekly 15: 31-10-2024.    
 ### Valentina Benitez Zapata       
@@ -201,9 +201,9 @@
 **What are you going to do this week?:** Start the development of the new proposed requirement, which is based on the selection of branches and the important information they offer for picking up the purchased product.      
 **Are there any obstacles in the way?:** No.
 ### Samuel Andrés Ariza Gómez    
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finalize updates to the component diagram and start drafting the pitch for the project. 
+**What are you going to do this week?:** Refine the pitch content, practice its delivery, and ensure alignment with the latest project updates in preparation for next week’s presentation    
+**Are there any obstacles in the way?:** No.    
 
 ## Weekly 16: 07-11-2024.    
 ### Valentina Benitez Zapata
@@ -215,7 +215,7 @@
 **What are you going to do this week?:** Modify the Django models to properly implement the requirement without drastically altering the existing application structure, thereby maintaining good scalability and complete the entire requirement.     
 **Are there any obstacles in the way?:** I encountered some difficulties applying the style in the branch selection section.    
 ### Samuel Andrés Ariza Gómez 
-**What did you do last week?:**  
-**What are you going to do this week?:**    
-**Are there any obstacles in the way?:**    
+**What did you do last week?:** Finalize and practice the pitch for the project presentation. Review and refine the component diagram as needed.  
+**What are you going to do this week?:** Present the pitch to the team, showcasing the project's progress and functionality   
+**Are there any obstacles in the way?:** No.  
 
